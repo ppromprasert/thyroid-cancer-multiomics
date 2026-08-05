@@ -1,0 +1,16 @@
+.DS_Store
+.env
+*.pem
+*.key
+*.idat
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.vcf
+*.vcf.gz
+*.maf
+*.rds
+*.RData
+data/raw/
+data/private/

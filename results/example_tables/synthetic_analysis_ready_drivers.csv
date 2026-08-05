@@ -1,0 +1,95 @@
+sample_id,gene,chrom,position,protein_change,is_canonical_hotspot,provisional_support,curated_support,analysis_ready_driver,support_class
+SYNTHY-002,BRAF,7,83276642,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-004,BRAF,7,76680791,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-006,HRAS,11,13194217,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-008,BRAF,7,22699661,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-008,KRAS,12,76614853,p.G12D,True,True,True,True,Provisional + curated
+SYNTHY-011,BRAF,7,57959016,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-011,RB1,13,65880732,p.X450Y,False,False,True,True,Curated only
+SYNTHY-013,BRAF,7,32315528,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-013,HRAS,11,93071054,p.X491Y,False,True,True,True,Provisional + curated
+SYNTHY-015,BRAF,7,20059271,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-016,BRAF,7,73217733,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-016,PTEN,10,20673722,p.X474Y,False,True,True,True,Provisional + curated
+SYNTHY-017,NRAS,1,85121935,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-018,NRAS,1,39436837,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-018,RET,10,18121151,p.X466Y,False,True,True,True,Provisional + curated
+SYNTHY-019,BRAF,7,81914170,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-020,PIK3CA,3,1572728,p.X54Y,False,False,True,True,Curated only
+SYNTHY-021,BRAF,7,93296060,p.X295Y,False,False,True,True,Curated only
+SYNTHY-022,BRAF,7,49979288,p.V600E,True,False,True,True,Curated only
+SYNTHY-023,BRAF,7,23243909,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-027,HRAS,11,7340862,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-028,BRAF,7,39585653,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-034,BRAF,7,17694651,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-036,PIK3CA,3,20576316,p.X302Y,False,True,True,True,Provisional + curated
+SYNTHY-037,BRAF,7,24007368,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-038,PTEN,10,31320327,p.X472Y,False,True,True,True,Provisional + curated
+SYNTHY-039,BRAF,7,32769628,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-039,HRAS,11,87174963,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-040,BRAF,7,14403779,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-043,NRAS,1,66147352,p.Q61R,True,False,True,True,Curated only
+SYNTHY-045,BRAF,7,20252821,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-047,BRAF,7,62432254,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-048,BRAF,7,21906463,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-048,HRAS,11,97053393,p.Q61R,True,False,True,True,Curated only
+SYNTHY-050,BRAF,7,68579262,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-050,NRAS,1,14923238,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-052,BRAF,7,9831552,p.V600E,True,False,True,True,Curated only
+SYNTHY-053,NRAS,1,93441372,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-056,BRAF,7,51835821,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-057,BRAF,7,95756360,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-057,NRAS,1,29369730,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-059,BRAF,7,76199569,p.V600E,True,False,True,True,Curated only
+SYNTHY-061,BRAF,7,24864764,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-063,PTEN,10,5915147,p.X238Y,False,True,True,True,Provisional + curated
+SYNTHY-064,BRAF,7,50188627,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-065,BRAF,7,2602631,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-065,HRAS,11,70395455,p.Q61R,True,False,True,True,Curated only
+SYNTHY-066,NRAS,1,57989344,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-067,BRAF,7,55044172,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-067,HRAS,11,27329604,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-068,HRAS,11,76526061,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-069,NRAS,1,55785230,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-074,PIK3CA,3,18393278,p.X109Y,False,True,True,True,Provisional + curated
+SYNTHY-077,BRAF,7,14023605,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-078,BRAF,7,68801803,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-079,BRAF,7,66365486,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-080,PIK3CA,3,88108955,p.X286Y,False,True,True,True,Provisional + curated
+SYNTHY-080,TP53,17,68505274,p.X354Y,False,True,True,True,Provisional + curated
+SYNTHY-082,BRAF,7,27709768,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-083,NRAS,1,93044395,p.X340Y,False,True,True,True,Provisional + curated
+SYNTHY-084,BRAF,7,31243296,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-084,HRAS,11,40655070,p.X341Y,False,True,True,True,Provisional + curated
+SYNTHY-085,BRAF,7,55858319,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-086,BRAF,7,77454435,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-089,KRAS,12,54738654,p.G12D,True,True,True,True,Provisional + curated
+SYNTHY-091,BRAF,7,44872573,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-094,APC,5,22024699,p.X404Y,False,True,True,True,Provisional + curated
+SYNTHY-098,BRAF,7,19653940,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-099,BRAF,7,96682280,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-100,BRAF,7,69933896,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-101,BRAF,7,18932392,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-101,HRAS,11,60450547,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-106,BRAF,7,8844695,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-108,BRAF,7,67781386,p.V600E,True,False,True,True,Curated only
+SYNTHY-109,NRAS,1,68282734,p.X132Y,False,True,True,True,Provisional + curated
+SYNTHY-110,BRAF,7,13588184,p.V600E,True,False,True,True,Curated only
+SYNTHY-111,BRAF,7,53758679,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-112,BRAF,7,96653378,p.X367Y,False,False,True,True,Curated only
+SYNTHY-117,BRAF,7,24026533,p.X332Y,False,True,True,True,Provisional + curated
+SYNTHY-121,BRAF,7,19062319,p.V600E,True,False,True,True,Curated only
+SYNTHY-121,RET,10,13143872,p.X315Y,False,True,True,True,Provisional + curated
+SYNTHY-122,NRAS,1,11776036,p.Q61R,True,True,True,True,Provisional + curated
+SYNTHY-125,BRAF,7,52506434,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-129,BRAF,7,21625862,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-132,KRAS,12,21042826,p.G12D,True,True,True,True,Provisional + curated
+SYNTHY-133,BRAF,7,45485524,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-139,BRAF,7,39462268,p.X416Y,False,True,True,True,Provisional + curated
+SYNTHY-142,BRAF,7,71060788,p.V600E,True,False,True,True,Curated only
+SYNTHY-144,BRAF,7,22029075,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-146,BRAF,7,25190769,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-147,KRAS,12,35310826,p.G12D,True,True,True,True,Provisional + curated
+SYNTHY-148,BRAF,7,31525780,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-149,BRAF,7,26387978,p.V600E,True,True,True,True,Provisional + curated
+SYNTHY-149,RET,10,46094510,p.X272Y,False,False,True,True,Curated only

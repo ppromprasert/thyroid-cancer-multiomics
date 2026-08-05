@@ -1,0 +1,140 @@
+dna_sample_id,disease_group,race_group,age_at_biopsy,sex,depth_group
+SYN-DNA-001,AWD,Unknown,74.4,Female,adequate
+SYN-DNA-002,AWD,Unknown,51.4,Female,adequate
+SYN-DNA-003,AWD,Black/African American,40.6,Male,adequate
+SYN-DNA-004,Other/unknown,Black/African American,45.9,Male,adequate
+SYN-DNA-005,Other/unknown,White,78.4,Male,adequate
+SYN-DNA-006,AWD,Unknown,45.2,Male,adequate
+SYN-DNA-007,AWD,Black/African American,70.2,Male,adequate
+SYN-DNA-008,AWD,Unknown,56.8,Male,adequate
+SYN-DNA-009,AWD,Unknown,47.2,Male,adequate
+SYN-DNA-010,AWD,White,86.0,Female,low-depth
+SYN-DNA-011,AWD,Black/African American,59.1,Female,adequate
+SYN-DNA-012,NED,Black/African American,65.5,Female,adequate
+SYN-DNA-013,Other/unknown,White,59.5,Female,adequate
+SYN-DNA-014,Other/unknown,Black/African American,83.5,Female,adequate
+SYN-DNA-015,NED,White,60.8,Female,adequate
+SYN-DNA-016,Other/unknown,Asian,44.6,Male,adequate
+SYN-DNA-017,AWD,White,57.2,Male,adequate
+SYN-DNA-018,AWD,White,68.9,Male,adequate
+SYN-DNA-019,AWD,Black/African American,30.9,Male,low-depth
+SYN-DNA-020,Other/unknown,Black/African American,51.0,Female,low-depth
+SYN-DNA-021,AWD,Black/African American,86.0,Male,adequate
+SYN-DNA-022,AWD,Asian,45.2,Female,adequate
+SYN-DNA-023,AWD,Unknown,68.9,Male,adequate
+SYN-DNA-024,Other/unknown,Black/African American,39.6,Female,adequate
+SYN-DNA-025,Other/unknown,White,57.7,Male,low-depth
+SYN-DNA-026,NED,Unknown,39.0,Female,adequate
+SYN-DNA-027,AWD,White,55.8,Male,adequate
+SYN-DNA-028,AWD,White,80.7,Female,adequate
+SYN-DNA-029,AWD,White,46.1,Male,adequate
+SYN-DNA-030,NED,White,44.8,Male,adequate
+SYN-DNA-031,NED,Unknown,28.3,Male,adequate
+SYN-DNA-032,AWD,White,70.3,Female,adequate
+SYN-DNA-033,AWD,White,63.7,Female,adequate
+SYN-DNA-034,AWD,Black/African American,51.1,Male,low-depth
+SYN-DNA-035,NED,White,65.8,Female,adequate
+SYN-DNA-036,AWD,Black/African American,71.3,Female,adequate
+SYN-DNA-037,NED,Unknown,56.6,Female,adequate
+SYN-DNA-038,NED,Black/African American,66.6,Female,adequate
+SYN-DNA-039,AWD,Unknown,39.9,Male,adequate
+SYN-DNA-040,AWD,Black/African American,71.5,Male,adequate
+SYN-DNA-041,AWD,White,31.1,Female,adequate
+SYN-DNA-042,Other/unknown,White,37.6,Female,adequate
+SYN-DNA-043,NED,White,65.0,Female,adequate
+SYN-DNA-044,NED,White,64.3,Female,adequate
+SYN-DNA-045,Other/unknown,Black/African American,43.1,Male,low-depth
+SYN-DNA-046,NED,White,65.0,Female,adequate
+SYN-DNA-047,Other/unknown,White,52.5,Female,adequate
+SYN-DNA-048,Other/unknown,White,53.4,Male,adequate
+SYN-DNA-049,AWD,White,59.3,Male,adequate
+SYN-DNA-050,NED,White,42.8,Male,adequate
+SYN-DNA-051,AWD,White,59.4,Female,adequate
+SYN-DNA-052,NED,Unknown,50.5,Female,adequate
+SYN-DNA-053,NED,White,49.0,Male,adequate
+SYN-DNA-054,Other/unknown,White,58.9,Female,adequate
+SYN-DNA-055,AWD,Black/African American,69.6,Female,adequate
+SYN-DNA-056,AWD,White,77.1,Male,adequate
+SYN-DNA-057,NED,Asian,56.2,Female,low-depth
+SYN-DNA-058,Other/unknown,White,57.4,Female,low-depth
+SYN-DNA-059,AWD,White,65.1,Female,adequate
+SYN-DNA-060,NED,White,24.8,Male,adequate
+SYN-DNA-061,AWD,White,53.3,Male,adequate
+SYN-DNA-062,AWD,White,64.0,Male,adequate
+SYN-DNA-063,AWD,White,77.9,Male,adequate
+SYN-DNA-064,NED,Black/African American,31.5,Female,adequate
+SYN-DNA-065,Other/unknown,White,44.8,Female,adequate
+SYN-DNA-066,AWD,White,58.6,Female,adequate
+SYN-DNA-067,AWD,Asian,80.1,Male,adequate
+SYN-DNA-068,AWD,Black/African American,38.7,Male,adequate
+SYN-DNA-069,Other/unknown,White,59.0,Male,adequate
+SYN-DNA-070,AWD,Black/African American,62.9,Male,adequate
+SYN-DNA-071,Other/unknown,Black/African American,56.3,Female,adequate
+SYN-DNA-072,NED,Unknown,82.2,Female,adequate
+SYN-DNA-073,AWD,Asian,58.9,Female,adequate
+SYN-DNA-074,AWD,White,58.6,Female,adequate
+SYN-DNA-075,NED,White,71.9,Female,adequate
+SYN-DNA-076,Other/unknown,Asian,68.8,Male,adequate
+SYN-DNA-077,Other/unknown,Asian,43.4,Female,adequate
+SYN-DNA-078,Other/unknown,Black/African American,52.2,Female,adequate
+SYN-DNA-079,AWD,White,38.7,Female,adequate
+SYN-DNA-080,AWD,White,63.8,Female,low-depth
+SYN-DNA-081,Other/unknown,White,56.9,Male,adequate
+SYN-DNA-082,AWD,Black/African American,54.2,Male,adequate
+SYN-DNA-083,NED,White,32.9,Female,low-depth
+SYN-DNA-084,NED,White,41.9,Female,adequate
+SYN-DNA-085,NED,Black/African American,44.0,Female,adequate
+SYN-DNA-086,AWD,Black/African American,69.7,Male,low-depth
+SYN-DNA-087,NED,Unknown,57.9,Male,adequate
+SYN-DNA-088,NED,White,85.5,Female,low-depth
+SYN-DNA-089,NED,White,47.5,Female,adequate
+SYN-DNA-090,NED,White,50.2,Male,adequate
+SYN-DNA-091,NED,Black/African American,18.9,Female,adequate
+SYN-DNA-092,Other/unknown,Unknown,64.6,Male,adequate
+SYN-DNA-093,AWD,Black/African American,54.6,Male,adequate
+SYN-DNA-094,AWD,White,63.7,Male,adequate
+SYN-DNA-095,AWD,White,60.5,Female,adequate
+SYN-DNA-096,AWD,White,55.4,Female,adequate
+SYN-DNA-097,AWD,Black/African American,35.9,Female,adequate
+SYN-DNA-098,Other/unknown,Black/African American,68.0,Male,adequate
+SYN-DNA-099,Other/unknown,Unknown,60.2,Male,adequate
+SYN-DNA-100,AWD,White,58.6,Male,adequate
+SYN-DNA-101,NED,Unknown,69.1,Female,adequate
+SYN-DNA-102,AWD,White,54.7,Female,adequate
+SYN-DNA-103,Other/unknown,White,86.0,Female,adequate
+SYN-DNA-104,NED,Black/African American,77.5,Female,adequate
+SYN-DNA-105,AWD,White,53.5,Male,adequate
+SYN-DNA-106,AWD,White,50.1,Female,low-depth
+SYN-DNA-107,AWD,White,55.1,Female,adequate
+SYN-DNA-108,AWD,Asian,53.9,Female,adequate
+SYN-DNA-109,NED,Asian,71.8,Female,low-depth
+SYN-DNA-110,Other/unknown,White,74.1,Female,adequate
+SYN-DNA-111,AWD,White,41.6,Male,adequate
+SYN-DNA-112,AWD,Black/African American,48.3,Female,adequate
+SYN-DNA-113,NED,Black/African American,46.0,Male,adequate
+SYN-DNA-114,AWD,Black/African American,55.0,Male,adequate
+SYN-DNA-115,NED,White,51.4,Male,low-depth
+SYN-DNA-116,Other/unknown,White,57.7,Female,adequate
+SYN-DNA-117,NED,Unknown,58.3,Male,adequate
+SYN-DNA-118,AWD,White,54.8,Female,adequate
+SYN-DNA-119,Other/unknown,Unknown,35.5,Male,adequate
+SYN-DNA-120,NED,White,47.3,Female,adequate
+SYN-DNA-121,AWD,Black/African American,60.2,Female,adequate
+SYN-DNA-122,AWD,Unknown,57.0,Male,adequate
+SYN-DNA-123,Other/unknown,White,60.6,Female,adequate
+SYN-DNA-124,AWD,Asian,86.0,Male,low-depth
+SYN-DNA-125,AWD,Asian,77.5,Male,adequate
+SYN-DNA-126,Other/unknown,White,50.5,Female,low-depth
+SYN-DNA-127,NED,White,41.3,Male,low-depth
+SYN-DNA-128,Other/unknown,Unknown,28.4,Female,adequate
+SYN-DNA-129,Other/unknown,White,81.3,Male,adequate
+SYN-DNA-130,Other/unknown,Asian,79.9,Female,adequate
+SYN-DNA-131,Other/unknown,Unknown,45.9,Male,adequate
+SYN-DNA-132,AWD,Unknown,56.6,Male,adequate
+SYN-DNA-133,AWD,Unknown,62.2,Male,adequate
+SYN-DNA-134,AWD,Unknown,72.0,Male,adequate
+SYN-DNA-135,Other/unknown,White,39.1,Female,low-depth
+SYN-DNA-136,AWD,Unknown,64.5,Female,adequate
+SYN-DNA-137,Other/unknown,Unknown,22.1,Female,adequate
+SYN-DNA-138,NED,White,56.4,Female,low-depth
+SYN-DNA-139,AWD,Black/African American,36.5,Male,adequate

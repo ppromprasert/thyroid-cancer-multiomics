@@ -1,0 +1,911 @@
+rna_sample_id,disease_group,program,score
+SYN-RNA-001,NED,Mitochondrial metabolism,-0.25191796700859936
+SYN-RNA-001,NED,Oxidative stress and ferroptosis,0.19843253148858367
+SYN-RNA-001,NED,MAPK signaling,0.13466416598155098
+SYN-RNA-001,NED,PI3K AKT signaling,0.16459995478031067
+SYN-RNA-001,NED,Thyroid differentiation and iodine metabolism,0.503646988317028
+SYN-RNA-001,NED,EMT and invasion,-0.6820479293320855
+SYN-RNA-001,NED,Inflammation and interferon response,0.06790119971066365
+SYN-RNA-002,NED,Mitochondrial metabolism,-0.39269302209630186
+SYN-RNA-002,NED,Oxidative stress and ferroptosis,0.6192104574004244
+SYN-RNA-002,NED,MAPK signaling,0.7355152382648736
+SYN-RNA-002,NED,PI3K AKT signaling,0.523529996873238
+SYN-RNA-002,NED,Thyroid differentiation and iodine metabolism,0.40313041674551414
+SYN-RNA-002,NED,EMT and invasion,-0.055961097681494695
+SYN-RNA-002,NED,Inflammation and interferon response,-1.115468785559775
+SYN-RNA-003,NED,Mitochondrial metabolism,0.20915778132123966
+SYN-RNA-003,NED,Oxidative stress and ferroptosis,0.20873832008242268
+SYN-RNA-003,NED,MAPK signaling,0.01130158070981448
+SYN-RNA-003,NED,PI3K AKT signaling,0.4093542172268132
+SYN-RNA-003,NED,Thyroid differentiation and iodine metabolism,-0.5707272519404961
+SYN-RNA-003,NED,EMT and invasion,-0.03303288532662741
+SYN-RNA-003,NED,Inflammation and interferon response,-0.32077180463956345
+SYN-RNA-004,NED,Mitochondrial metabolism,0.29430660117039903
+SYN-RNA-004,NED,Oxidative stress and ferroptosis,0.2452973226478523
+SYN-RNA-004,NED,MAPK signaling,0.2331739948627317
+SYN-RNA-004,NED,PI3K AKT signaling,-0.12466551694622736
+SYN-RNA-004,NED,Thyroid differentiation and iodine metabolism,1.0042083577486112
+SYN-RNA-004,NED,EMT and invasion,-0.19270368479459585
+SYN-RNA-004,NED,Inflammation and interferon response,0.5552232940195114
+SYN-RNA-005,NED,Mitochondrial metabolism,-0.5928130646666708
+SYN-RNA-005,NED,Oxidative stress and ferroptosis,-0.7556631880326696
+SYN-RNA-005,NED,MAPK signaling,-0.989094424702934
+SYN-RNA-005,NED,PI3K AKT signaling,0.3420591491848172
+SYN-RNA-005,NED,Thyroid differentiation and iodine metabolism,0.12382091938204116
+SYN-RNA-005,NED,EMT and invasion,-0.05659297798798747
+SYN-RNA-005,NED,Inflammation and interferon response,-0.48769775720048547
+SYN-RNA-006,NED,Mitochondrial metabolism,-0.2935582739824225
+SYN-RNA-006,NED,Oxidative stress and ferroptosis,-0.25405216864657193
+SYN-RNA-006,NED,MAPK signaling,0.14752127004651447
+SYN-RNA-006,NED,PI3K AKT signaling,0.4153407387125172
+SYN-RNA-006,NED,Thyroid differentiation and iodine metabolism,-0.5992701149655367
+SYN-RNA-006,NED,EMT and invasion,0.39396147209041643
+SYN-RNA-006,NED,Inflammation and interferon response,1.2329175663091454
+SYN-RNA-007,NED,Mitochondrial metabolism,-0.16174482153831352
+SYN-RNA-007,NED,Oxidative stress and ferroptosis,-0.32945964443635756
+SYN-RNA-007,NED,MAPK signaling,0.11045263835565348
+SYN-RNA-007,NED,PI3K AKT signaling,-0.034658545421219294
+SYN-RNA-007,NED,Thyroid differentiation and iodine metabolism,-0.4653643270201327
+SYN-RNA-007,NED,EMT and invasion,-0.6192090668017042
+SYN-RNA-007,NED,Inflammation and interferon response,0.3590606676397325
+SYN-RNA-008,NED,Mitochondrial metabolism,0.22980434235503597
+SYN-RNA-008,NED,Oxidative stress and ferroptosis,-0.592039913038374
+SYN-RNA-008,NED,MAPK signaling,0.23126953857592517
+SYN-RNA-008,NED,PI3K AKT signaling,0.8686177482976456
+SYN-RNA-008,NED,Thyroid differentiation and iodine metabolism,-0.11130917680119465
+SYN-RNA-008,NED,EMT and invasion,0.17609826605564008
+SYN-RNA-008,NED,Inflammation and interferon response,-0.7840375775051376
+SYN-RNA-009,NED,Mitochondrial metabolism,0.29017117690315625
+SYN-RNA-009,NED,Oxidative stress and ferroptosis,0.36369336464078306
+SYN-RNA-009,NED,MAPK signaling,-0.6046053144422978
+SYN-RNA-009,NED,PI3K AKT signaling,-0.2988335898142412
+SYN-RNA-009,NED,Thyroid differentiation and iodine metabolism,-1.1440988496894016
+SYN-RNA-009,NED,EMT and invasion,0.17294327321391095
+SYN-RNA-009,NED,Inflammation and interferon response,0.41212429593201266
+SYN-RNA-010,NED,Mitochondrial metabolism,-0.37948340361301
+SYN-RNA-010,NED,Oxidative stress and ferroptosis,-0.3720933296409131
+SYN-RNA-010,NED,MAPK signaling,-0.07685201206333707
+SYN-RNA-010,NED,PI3K AKT signaling,0.9438512476757287
+SYN-RNA-010,NED,Thyroid differentiation and iodine metabolism,-0.4207108476681486
+SYN-RNA-010,NED,EMT and invasion,-0.5939839062054955
+SYN-RNA-010,NED,Inflammation and interferon response,0.3062707810275468
+SYN-RNA-011,NED,Mitochondrial metabolism,0.05233056906440953
+SYN-RNA-011,NED,Oxidative stress and ferroptosis,-0.3603154386073408
+SYN-RNA-011,NED,MAPK signaling,0.5307001039122289
+SYN-RNA-011,NED,PI3K AKT signaling,0.46438062424293836
+SYN-RNA-011,NED,Thyroid differentiation and iodine metabolism,0.31117866358156077
+SYN-RNA-011,NED,EMT and invasion,0.19942421055903137
+SYN-RNA-011,NED,Inflammation and interferon response,0.8706285597745748
+SYN-RNA-012,NED,Mitochondrial metabolism,-0.4858349598879299
+SYN-RNA-012,NED,Oxidative stress and ferroptosis,-0.25367250986325174
+SYN-RNA-012,NED,MAPK signaling,0.32292146478796435
+SYN-RNA-012,NED,PI3K AKT signaling,0.24060790390329276
+SYN-RNA-012,NED,Thyroid differentiation and iodine metabolism,-0.16321594967582737
+SYN-RNA-012,NED,EMT and invasion,0.4540740255363612
+SYN-RNA-012,NED,Inflammation and interferon response,0.6322465171907127
+SYN-RNA-013,NED,Mitochondrial metabolism,-0.44495937029282007
+SYN-RNA-013,NED,Oxidative stress and ferroptosis,0.18517581075868444
+SYN-RNA-013,NED,MAPK signaling,0.43785901209236144
+SYN-RNA-013,NED,PI3K AKT signaling,0.8091574096791381
+SYN-RNA-013,NED,Thyroid differentiation and iodine metabolism,-0.037536951982843444
+SYN-RNA-013,NED,EMT and invasion,-0.26853111544361924
+SYN-RNA-013,NED,Inflammation and interferon response,0.7897260234749037
+SYN-RNA-014,NED,Mitochondrial metabolism,-0.1612554746911888
+SYN-RNA-014,NED,Oxidative stress and ferroptosis,-0.3761299794005097
+SYN-RNA-014,NED,MAPK signaling,-0.25523838092269385
+SYN-RNA-014,NED,PI3K AKT signaling,-0.9759150133484985
+SYN-RNA-014,NED,Thyroid differentiation and iodine metabolism,-0.5153278531038923
+SYN-RNA-014,NED,EMT and invasion,0.6864472659913388
+SYN-RNA-014,NED,Inflammation and interferon response,0.16769937136379393
+SYN-RNA-015,NED,Mitochondrial metabolism,0.08248416643673064
+SYN-RNA-015,NED,Oxidative stress and ferroptosis,0.10157517006171624
+SYN-RNA-015,NED,MAPK signaling,-0.34518757556926283
+SYN-RNA-015,NED,PI3K AKT signaling,-0.20806914497385517
+SYN-RNA-015,NED,Thyroid differentiation and iodine metabolism,0.28625364512488916
+SYN-RNA-015,NED,EMT and invasion,-0.5184590518367181
+SYN-RNA-015,NED,Inflammation and interferon response,0.29332957921804237
+SYN-RNA-016,NED,Mitochondrial metabolism,-0.4302612994122683
+SYN-RNA-016,NED,Oxidative stress and ferroptosis,0.2173597549177023
+SYN-RNA-016,NED,MAPK signaling,0.054228112773920936
+SYN-RNA-016,NED,PI3K AKT signaling,0.5422523102735868
+SYN-RNA-016,NED,Thyroid differentiation and iodine metabolism,-0.2607514901764365
+SYN-RNA-016,NED,EMT and invasion,-0.5440613978594555
+SYN-RNA-016,NED,Inflammation and interferon response,0.48679613992414006
+SYN-RNA-017,NED,Mitochondrial metabolism,0.10567726311443959
+SYN-RNA-017,NED,Oxidative stress and ferroptosis,-0.6513187256780054
+SYN-RNA-017,NED,MAPK signaling,-0.5023873010133497
+SYN-RNA-017,NED,PI3K AKT signaling,-0.44760610170770637
+SYN-RNA-017,NED,Thyroid differentiation and iodine metabolism,-0.025245560264442357
+SYN-RNA-017,NED,EMT and invasion,-0.6809270106489645
+SYN-RNA-017,NED,Inflammation and interferon response,-0.35925965020475564
+SYN-RNA-018,NED,Mitochondrial metabolism,0.12165332210759351
+SYN-RNA-018,NED,Oxidative stress and ferroptosis,0.44484945559390265
+SYN-RNA-018,NED,MAPK signaling,0.013574009802588537
+SYN-RNA-018,NED,PI3K AKT signaling,-0.2427065694009115
+SYN-RNA-018,NED,Thyroid differentiation and iodine metabolism,0.10624433466622721
+SYN-RNA-018,NED,EMT and invasion,0.0764298103053503
+SYN-RNA-018,NED,Inflammation and interferon response,-0.39773952911946103
+SYN-RNA-019,NED,Mitochondrial metabolism,-0.19112494657053614
+SYN-RNA-019,NED,Oxidative stress and ferroptosis,-0.11597978461859951
+SYN-RNA-019,NED,MAPK signaling,-0.403251964240695
+SYN-RNA-019,NED,PI3K AKT signaling,-0.5530724933220046
+SYN-RNA-019,NED,Thyroid differentiation and iodine metabolism,0.16439048848683083
+SYN-RNA-019,NED,EMT and invasion,0.5682204638772945
+SYN-RNA-019,NED,Inflammation and interferon response,0.13366397949067624
+SYN-RNA-020,NED,Mitochondrial metabolism,-0.1792483172496421
+SYN-RNA-020,NED,Oxidative stress and ferroptosis,0.23880910282405113
+SYN-RNA-020,NED,MAPK signaling,0.2389886082009825
+SYN-RNA-020,NED,PI3K AKT signaling,0.07719170925187484
+SYN-RNA-020,NED,Thyroid differentiation and iodine metabolism,-0.6182644622553092
+SYN-RNA-020,NED,EMT and invasion,-0.48001632523812093
+SYN-RNA-020,NED,Inflammation and interferon response,0.3945978811949688
+SYN-RNA-021,NED,Mitochondrial metabolism,0.10238685060701383
+SYN-RNA-021,NED,Oxidative stress and ferroptosis,-0.243084387141221
+SYN-RNA-021,NED,MAPK signaling,-0.5491555939404816
+SYN-RNA-021,NED,PI3K AKT signaling,0.4474928261855948
+SYN-RNA-021,NED,Thyroid differentiation and iodine metabolism,0.05349951611267624
+SYN-RNA-021,NED,EMT and invasion,-0.46903576188920665
+SYN-RNA-021,NED,Inflammation and interferon response,-0.2824840975722638
+SYN-RNA-022,NED,Mitochondrial metabolism,-0.22101662388089324
+SYN-RNA-022,NED,Oxidative stress and ferroptosis,-0.29097701872070975
+SYN-RNA-022,NED,MAPK signaling,0.11599929911242862
+SYN-RNA-022,NED,PI3K AKT signaling,0.06322823133705749
+SYN-RNA-022,NED,Thyroid differentiation and iodine metabolism,-0.538273022943424
+SYN-RNA-022,NED,EMT and invasion,0.4463807572117234
+SYN-RNA-022,NED,Inflammation and interferon response,0.7904384420294236
+SYN-RNA-023,NED,Mitochondrial metabolism,-0.1270990146844963
+SYN-RNA-023,NED,Oxidative stress and ferroptosis,0.648223836842803
+SYN-RNA-023,NED,MAPK signaling,-0.41602054722184284
+SYN-RNA-023,NED,PI3K AKT signaling,0.45687308897935375
+SYN-RNA-023,NED,Thyroid differentiation and iodine metabolism,0.40312908371138634
+SYN-RNA-023,NED,EMT and invasion,0.7658012290691558
+SYN-RNA-023,NED,Inflammation and interferon response,0.4857639149843437
+SYN-RNA-024,NED,Mitochondrial metabolism,1.0139956305538997
+SYN-RNA-024,NED,Oxidative stress and ferroptosis,0.2979866762791342
+SYN-RNA-024,NED,MAPK signaling,0.9804818853647013
+SYN-RNA-024,NED,PI3K AKT signaling,-0.5250162646998298
+SYN-RNA-024,NED,Thyroid differentiation and iodine metabolism,-0.18872656140370464
+SYN-RNA-024,NED,EMT and invasion,-0.26754327409621065
+SYN-RNA-024,NED,Inflammation and interferon response,-0.2712569525910193
+SYN-RNA-025,NED,Mitochondrial metabolism,-0.7410443763766678
+SYN-RNA-025,NED,Oxidative stress and ferroptosis,-0.2983344286140584
+SYN-RNA-025,NED,MAPK signaling,-0.2869928501713994
+SYN-RNA-025,NED,PI3K AKT signaling,0.48912547420525987
+SYN-RNA-025,NED,Thyroid differentiation and iodine metabolism,-0.5678713050206532
+SYN-RNA-025,NED,EMT and invasion,-0.4454818725272274
+SYN-RNA-025,NED,Inflammation and interferon response,-0.2969732535755203
+SYN-RNA-026,NED,Mitochondrial metabolism,0.5264478572578761
+SYN-RNA-026,NED,Oxidative stress and ferroptosis,0.20568122549018478
+SYN-RNA-026,NED,MAPK signaling,0.10466459358209201
+SYN-RNA-026,NED,PI3K AKT signaling,0.24140482558360174
+SYN-RNA-026,NED,Thyroid differentiation and iodine metabolism,0.005748322448349347
+SYN-RNA-026,NED,EMT and invasion,-0.006170646322482014
+SYN-RNA-026,NED,Inflammation and interferon response,0.5427565176946695
+SYN-RNA-027,NED,Mitochondrial metabolism,0.5477508538206111
+SYN-RNA-027,NED,Oxidative stress and ferroptosis,-0.266924501931144
+SYN-RNA-027,NED,MAPK signaling,0.002711004007698555
+SYN-RNA-027,NED,PI3K AKT signaling,-0.09871512515786837
+SYN-RNA-027,NED,Thyroid differentiation and iodine metabolism,0.8964681464698663
+SYN-RNA-027,NED,EMT and invasion,-0.5950845820494921
+SYN-RNA-027,NED,Inflammation and interferon response,0.38269979384281944
+SYN-RNA-028,NED,Mitochondrial metabolism,0.2536646723651613
+SYN-RNA-028,NED,Oxidative stress and ferroptosis,0.19494304397333306
+SYN-RNA-028,NED,MAPK signaling,0.14227104784270006
+SYN-RNA-028,NED,PI3K AKT signaling,-0.8369813093202352
+SYN-RNA-028,NED,Thyroid differentiation and iodine metabolism,-0.5927013570349318
+SYN-RNA-028,NED,EMT and invasion,0.7547277536182582
+SYN-RNA-028,NED,Inflammation and interferon response,1.130367251573506
+SYN-RNA-029,NED,Mitochondrial metabolism,0.13683103123608556
+SYN-RNA-029,NED,Oxidative stress and ferroptosis,-0.45100292904947265
+SYN-RNA-029,NED,MAPK signaling,-0.4310775027238196
+SYN-RNA-029,NED,PI3K AKT signaling,-0.012874287044988796
+SYN-RNA-029,NED,Thyroid differentiation and iodine metabolism,0.8092521561431404
+SYN-RNA-029,NED,EMT and invasion,-0.14824570824544164
+SYN-RNA-029,NED,Inflammation and interferon response,-0.5066112130334238
+SYN-RNA-030,NED,Mitochondrial metabolism,-0.34687826220271023
+SYN-RNA-030,NED,Oxidative stress and ferroptosis,-0.6127130759915094
+SYN-RNA-030,NED,MAPK signaling,0.3843555323113868
+SYN-RNA-030,NED,PI3K AKT signaling,-0.19578567200815744
+SYN-RNA-030,NED,Thyroid differentiation and iodine metabolism,-0.017530052312431203
+SYN-RNA-030,NED,EMT and invasion,1.056941130074719
+SYN-RNA-030,NED,Inflammation and interferon response,0.3789182772167938
+SYN-RNA-031,NED,Mitochondrial metabolism,0.08296735086602879
+SYN-RNA-031,NED,Oxidative stress and ferroptosis,0.4898849267525233
+SYN-RNA-031,NED,MAPK signaling,0.5763843354765256
+SYN-RNA-031,NED,PI3K AKT signaling,-0.15501103715703815
+SYN-RNA-031,NED,Thyroid differentiation and iodine metabolism,0.4248868161777501
+SYN-RNA-031,NED,EMT and invasion,0.09080564094143732
+SYN-RNA-031,NED,Inflammation and interferon response,0.4261760216252542
+SYN-RNA-032,NED,Mitochondrial metabolism,-0.056451129921310766
+SYN-RNA-032,NED,Oxidative stress and ferroptosis,0.2985186974120767
+SYN-RNA-032,NED,MAPK signaling,-0.28925146095532606
+SYN-RNA-032,NED,PI3K AKT signaling,0.5089877700034027
+SYN-RNA-032,NED,Thyroid differentiation and iodine metabolism,-0.6246145802318969
+SYN-RNA-032,NED,EMT and invasion,-0.2608393236339335
+SYN-RNA-032,NED,Inflammation and interferon response,-0.2644307175933769
+SYN-RNA-033,NED,Mitochondrial metabolism,-0.6831412858061153
+SYN-RNA-033,NED,Oxidative stress and ferroptosis,0.5886319515867207
+SYN-RNA-033,NED,MAPK signaling,0.10307426901466113
+SYN-RNA-033,NED,PI3K AKT signaling,0.24043032944331816
+SYN-RNA-033,NED,Thyroid differentiation and iodine metabolism,0.7193243723255495
+SYN-RNA-033,NED,EMT and invasion,0.1202674464046197
+SYN-RNA-033,NED,Inflammation and interferon response,-0.21465294670726914
+SYN-RNA-034,NED,Mitochondrial metabolism,0.63328257880603
+SYN-RNA-034,NED,Oxidative stress and ferroptosis,0.4018536419506955
+SYN-RNA-034,NED,MAPK signaling,-0.4657321482450075
+SYN-RNA-034,NED,PI3K AKT signaling,0.11358866220734107
+SYN-RNA-034,NED,Thyroid differentiation and iodine metabolism,-0.48840647100196277
+SYN-RNA-034,NED,EMT and invasion,-0.1570339410352724
+SYN-RNA-034,NED,Inflammation and interferon response,-0.050948234661507955
+SYN-RNA-035,NED,Mitochondrial metabolism,-0.13999098335142454
+SYN-RNA-035,NED,Oxidative stress and ferroptosis,-0.3380287264869736
+SYN-RNA-035,NED,MAPK signaling,-0.19416167749973937
+SYN-RNA-035,NED,PI3K AKT signaling,-0.6331782724426688
+SYN-RNA-035,NED,Thyroid differentiation and iodine metabolism,-0.28763387085377423
+SYN-RNA-035,NED,EMT and invasion,-0.6297830687505364
+SYN-RNA-035,NED,Inflammation and interferon response,-0.7465632094379919
+SYN-RNA-036,NED,Mitochondrial metabolism,0.5011723702739511
+SYN-RNA-036,NED,Oxidative stress and ferroptosis,0.5196320275494866
+SYN-RNA-036,NED,MAPK signaling,-0.5559402833508377
+SYN-RNA-036,NED,PI3K AKT signaling,0.15779825293089814
+SYN-RNA-036,NED,Thyroid differentiation and iodine metabolism,0.12245086933271893
+SYN-RNA-036,NED,EMT and invasion,0.25019737581506923
+SYN-RNA-036,NED,Inflammation and interferon response,0.4328452582929951
+SYN-RNA-037,NED,Mitochondrial metabolism,0.3744035700674501
+SYN-RNA-037,NED,Oxidative stress and ferroptosis,0.29229844356126977
+SYN-RNA-037,NED,MAPK signaling,0.0982397596809602
+SYN-RNA-037,NED,PI3K AKT signaling,-0.22738993174328628
+SYN-RNA-037,NED,Thyroid differentiation and iodine metabolism,0.22364938580930457
+SYN-RNA-037,NED,EMT and invasion,0.10516207026736746
+SYN-RNA-037,NED,Inflammation and interferon response,-0.6267685381504374
+SYN-RNA-038,NED,Mitochondrial metabolism,-0.6056731582963826
+SYN-RNA-038,NED,Oxidative stress and ferroptosis,0.2870021491527294
+SYN-RNA-038,NED,MAPK signaling,0.5358372507699948
+SYN-RNA-038,NED,PI3K AKT signaling,-0.09653741457837696
+SYN-RNA-038,NED,Thyroid differentiation and iodine metabolism,0.5975700820155367
+SYN-RNA-038,NED,EMT and invasion,0.22936266763778895
+SYN-RNA-038,NED,Inflammation and interferon response,0.2610201153110552
+SYN-RNA-039,NED,Mitochondrial metabolism,0.270098107610743
+SYN-RNA-039,NED,Oxidative stress and ferroptosis,0.03857291240863593
+SYN-RNA-039,NED,MAPK signaling,-0.1710277095479119
+SYN-RNA-039,NED,PI3K AKT signaling,0.9635821998120816
+SYN-RNA-039,NED,Thyroid differentiation and iodine metabolism,-0.14015257131515851
+SYN-RNA-039,NED,EMT and invasion,0.5803676207091151
+SYN-RNA-039,NED,Inflammation and interferon response,-0.39234508665180556
+SYN-RNA-040,NED,Mitochondrial metabolism,0.6205394983716807
+SYN-RNA-040,NED,Oxidative stress and ferroptosis,0.336046213591275
+SYN-RNA-040,NED,MAPK signaling,0.18262163182018099
+SYN-RNA-040,NED,PI3K AKT signaling,0.18121165746501028
+SYN-RNA-040,NED,Thyroid differentiation and iodine metabolism,-0.46814096780593784
+SYN-RNA-040,NED,EMT and invasion,0.0067611589234274835
+SYN-RNA-040,NED,Inflammation and interferon response,-0.12387198531305665
+SYN-RNA-041,NED,Mitochondrial metabolism,0.37392388254271813
+SYN-RNA-041,NED,Oxidative stress and ferroptosis,0.05159224623265027
+SYN-RNA-041,NED,MAPK signaling,-0.24613286008537208
+SYN-RNA-041,NED,PI3K AKT signaling,-0.439994000394935
+SYN-RNA-041,NED,Thyroid differentiation and iodine metabolism,0.3094965118184019
+SYN-RNA-041,NED,EMT and invasion,-0.2609100992525162
+SYN-RNA-041,NED,Inflammation and interferon response,0.38621990994977073
+SYN-RNA-042,NED,Mitochondrial metabolism,0.36339900256972885
+SYN-RNA-042,NED,Oxidative stress and ferroptosis,0.05709560334338261
+SYN-RNA-042,NED,MAPK signaling,1.1126623227684707
+SYN-RNA-042,NED,PI3K AKT signaling,-0.34589676427277777
+SYN-RNA-042,NED,Thyroid differentiation and iodine metabolism,-0.2679411228941835
+SYN-RNA-042,NED,EMT and invasion,0.8881113199486651
+SYN-RNA-042,NED,Inflammation and interferon response,0.8211966185739279
+SYN-RNA-043,NED,Mitochondrial metabolism,0.9318687052458613
+SYN-RNA-043,NED,Oxidative stress and ferroptosis,0.6114879214983013
+SYN-RNA-043,NED,MAPK signaling,0.12224940219809452
+SYN-RNA-043,NED,PI3K AKT signaling,-0.71762218659311
+SYN-RNA-043,NED,Thyroid differentiation and iodine metabolism,0.2323834802458765
+SYN-RNA-043,NED,EMT and invasion,0.8548425354589596
+SYN-RNA-043,NED,Inflammation and interferon response,-0.3145097329428708
+SYN-RNA-044,NED,Mitochondrial metabolism,-0.06666447411202316
+SYN-RNA-044,NED,Oxidative stress and ferroptosis,-0.10909882602890164
+SYN-RNA-044,NED,MAPK signaling,0.38978218359732586
+SYN-RNA-044,NED,PI3K AKT signaling,-0.7311889723984227
+SYN-RNA-044,NED,Thyroid differentiation and iodine metabolism,-0.43109612244018336
+SYN-RNA-044,NED,EMT and invasion,-0.6264431659852878
+SYN-RNA-044,NED,Inflammation and interferon response,1.0434919027395857
+SYN-RNA-045,NED,Mitochondrial metabolism,-0.14682144467174313
+SYN-RNA-045,NED,Oxidative stress and ferroptosis,-0.10063215677315841
+SYN-RNA-045,NED,MAPK signaling,-0.16345815762925
+SYN-RNA-045,NED,PI3K AKT signaling,0.587045389818605
+SYN-RNA-045,NED,Thyroid differentiation and iodine metabolism,-0.34602367364901104
+SYN-RNA-045,NED,EMT and invasion,-0.16346590735049046
+SYN-RNA-045,NED,Inflammation and interferon response,0.42140764808607256
+SYN-RNA-046,NED,Mitochondrial metabolism,0.5397641576191546
+SYN-RNA-046,NED,Oxidative stress and ferroptosis,-0.1813465566700522
+SYN-RNA-046,NED,MAPK signaling,0.39126893946175295
+SYN-RNA-046,NED,PI3K AKT signaling,-0.5066924896825821
+SYN-RNA-046,NED,Thyroid differentiation and iodine metabolism,-0.49281616681599877
+SYN-RNA-046,NED,EMT and invasion,0.25929109650006027
+SYN-RNA-046,NED,Inflammation and interferon response,0.5964221921469773
+SYN-RNA-047,NED,Mitochondrial metabolism,-0.6950466165044877
+SYN-RNA-047,NED,Oxidative stress and ferroptosis,0.41322393287765163
+SYN-RNA-047,NED,MAPK signaling,0.08045356193180214
+SYN-RNA-047,NED,PI3K AKT signaling,0.19264665245659562
+SYN-RNA-047,NED,Thyroid differentiation and iodine metabolism,0.7427453202697807
+SYN-RNA-047,NED,EMT and invasion,-0.21251520899335102
+SYN-RNA-047,NED,Inflammation and interferon response,0.29802221306203824
+SYN-RNA-048,NED,Mitochondrial metabolism,0.4238052546199004
+SYN-RNA-048,NED,Oxidative stress and ferroptosis,0.5844485535584013
+SYN-RNA-048,NED,MAPK signaling,0.18997048919796006
+SYN-RNA-048,NED,PI3K AKT signaling,-0.08255044347275614
+SYN-RNA-048,NED,Thyroid differentiation and iodine metabolism,0.339494458082644
+SYN-RNA-048,NED,EMT and invasion,0.49799920361315014
+SYN-RNA-048,NED,Inflammation and interferon response,0.004876615894055765
+SYN-RNA-049,NED,Mitochondrial metabolism,-0.18159896437990602
+SYN-RNA-049,NED,Oxidative stress and ferroptosis,-0.15578181630313193
+SYN-RNA-049,NED,MAPK signaling,-0.1574523320789137
+SYN-RNA-049,NED,PI3K AKT signaling,0.23601330743366083
+SYN-RNA-049,NED,Thyroid differentiation and iodine metabolism,-0.4256084062227966
+SYN-RNA-049,NED,EMT and invasion,-0.3233171901963794
+SYN-RNA-049,NED,Inflammation and interferon response,-0.634653586064554
+SYN-RNA-050,NED,Mitochondrial metabolism,0.731592523687972
+SYN-RNA-050,NED,Oxidative stress and ferroptosis,0.3301822668014252
+SYN-RNA-050,NED,MAPK signaling,-0.11759817627763632
+SYN-RNA-050,NED,PI3K AKT signaling,-0.40899624882477464
+SYN-RNA-050,NED,Thyroid differentiation and iodine metabolism,0.0929280843660293
+SYN-RNA-050,NED,EMT and invasion,-0.4143244111582606
+SYN-RNA-050,NED,Inflammation and interferon response,0.3120705861444484
+SYN-RNA-051,NED,Mitochondrial metabolism,0.5662607821780158
+SYN-RNA-051,NED,Oxidative stress and ferroptosis,-0.09983895738450498
+SYN-RNA-051,NED,MAPK signaling,0.4537047963068512
+SYN-RNA-051,NED,PI3K AKT signaling,-1.2138139445696174
+SYN-RNA-051,NED,Thyroid differentiation and iodine metabolism,0.5113338951143414
+SYN-RNA-051,NED,EMT and invasion,1.1012406101466705
+SYN-RNA-051,NED,Inflammation and interferon response,-0.2545547373672269
+SYN-RNA-052,NED,Mitochondrial metabolism,-0.5283601841051221
+SYN-RNA-052,NED,Oxidative stress and ferroptosis,-0.45757066006968167
+SYN-RNA-052,NED,MAPK signaling,0.0055683946952532065
+SYN-RNA-052,NED,PI3K AKT signaling,0.1959708293750297
+SYN-RNA-052,NED,Thyroid differentiation and iodine metabolism,0.12289405419532995
+SYN-RNA-052,NED,EMT and invasion,-0.720794746659738
+SYN-RNA-052,NED,Inflammation and interferon response,-0.6765578146816909
+SYN-RNA-053,NED,Mitochondrial metabolism,-0.27059885226641045
+SYN-RNA-053,NED,Oxidative stress and ferroptosis,0.4741407171836987
+SYN-RNA-053,NED,MAPK signaling,1.0565773417077116
+SYN-RNA-053,NED,PI3K AKT signaling,0.3013424997117698
+SYN-RNA-053,NED,Thyroid differentiation and iodine metabolism,0.5424963871346012
+SYN-RNA-053,NED,EMT and invasion,0.5314567449043621
+SYN-RNA-053,NED,Inflammation and interferon response,0.7197959149124314
+SYN-RNA-054,NED,Mitochondrial metabolism,-0.3710209334855378
+SYN-RNA-054,NED,Oxidative stress and ferroptosis,-0.8466572198629959
+SYN-RNA-054,NED,MAPK signaling,-0.1531137939493592
+SYN-RNA-054,NED,PI3K AKT signaling,-0.15915003084230456
+SYN-RNA-054,NED,Thyroid differentiation and iodine metabolism,0.17630206852031458
+SYN-RNA-054,NED,EMT and invasion,0.483187917276143
+SYN-RNA-054,NED,Inflammation and interferon response,-0.06618194630655631
+SYN-RNA-055,NED,Mitochondrial metabolism,0.0009598426539173217
+SYN-RNA-055,NED,Oxidative stress and ferroptosis,0.976084659504365
+SYN-RNA-055,NED,MAPK signaling,0.19272493224577056
+SYN-RNA-055,NED,PI3K AKT signaling,-0.16929728281875744
+SYN-RNA-055,NED,Thyroid differentiation and iodine metabolism,0.4035453906188745
+SYN-RNA-055,NED,EMT and invasion,-0.4134029799971321
+SYN-RNA-055,NED,Inflammation and interferon response,-0.36496752752655387
+SYN-RNA-056,NED,Mitochondrial metabolism,0.03285555213451247
+SYN-RNA-056,NED,Oxidative stress and ferroptosis,-0.32719722945410606
+SYN-RNA-056,NED,MAPK signaling,0.13397147602798123
+SYN-RNA-056,NED,PI3K AKT signaling,0.22544964123254202
+SYN-RNA-056,NED,Thyroid differentiation and iodine metabolism,-0.05426129501089366
+SYN-RNA-056,NED,EMT and invasion,-0.32483371493573726
+SYN-RNA-056,NED,Inflammation and interferon response,0.5110011618855563
+SYN-RNA-057,NED,Mitochondrial metabolism,0.3175663937425663
+SYN-RNA-057,NED,Oxidative stress and ferroptosis,-0.5743552863755401
+SYN-RNA-057,NED,MAPK signaling,0.44647786317968846
+SYN-RNA-057,NED,PI3K AKT signaling,0.6297971638159129
+SYN-RNA-057,NED,Thyroid differentiation and iodine metabolism,-0.07700951013774623
+SYN-RNA-057,NED,EMT and invasion,0.38369215802058615
+SYN-RNA-057,NED,Inflammation and interferon response,0.4747599757471957
+SYN-RNA-058,NED,Mitochondrial metabolism,-0.7765268791383474
+SYN-RNA-058,NED,Oxidative stress and ferroptosis,-0.022096542801241747
+SYN-RNA-058,NED,MAPK signaling,0.2982012694738847
+SYN-RNA-058,NED,PI3K AKT signaling,0.207480531090919
+SYN-RNA-058,NED,Thyroid differentiation and iodine metabolism,0.22627832110754129
+SYN-RNA-058,NED,EMT and invasion,0.4114670217131145
+SYN-RNA-058,NED,Inflammation and interferon response,0.027093848346388
+SYN-RNA-059,NED,Mitochondrial metabolism,-0.03014118280182467
+SYN-RNA-059,NED,Oxidative stress and ferroptosis,0.12703339765793756
+SYN-RNA-059,NED,MAPK signaling,0.39645173104079434
+SYN-RNA-059,NED,PI3K AKT signaling,0.061053078216115775
+SYN-RNA-059,NED,Thyroid differentiation and iodine metabolism,-0.5238844525002679
+SYN-RNA-059,NED,EMT and invasion,-0.5348514899322895
+SYN-RNA-059,NED,Inflammation and interferon response,-0.4047406560818991
+SYN-RNA-060,NED,Mitochondrial metabolism,-0.210691318700846
+SYN-RNA-060,NED,Oxidative stress and ferroptosis,-0.05898198749769417
+SYN-RNA-060,NED,MAPK signaling,0.03723174999515308
+SYN-RNA-060,NED,PI3K AKT signaling,0.5241004675841394
+SYN-RNA-060,NED,Thyroid differentiation and iodine metabolism,0.23694689907301048
+SYN-RNA-060,NED,EMT and invasion,0.20347304717845946
+SYN-RNA-060,NED,Inflammation and interferon response,0.5334008741060697
+SYN-RNA-061,NED,Mitochondrial metabolism,0.2196723754754827
+SYN-RNA-061,NED,Oxidative stress and ferroptosis,0.39026919894390416
+SYN-RNA-061,NED,MAPK signaling,0.18543736617519846
+SYN-RNA-061,NED,PI3K AKT signaling,0.06695187358256781
+SYN-RNA-061,NED,Thyroid differentiation and iodine metabolism,-0.2901555908421743
+SYN-RNA-061,NED,EMT and invasion,0.5008929418644258
+SYN-RNA-061,NED,Inflammation and interferon response,0.1252419892265292
+SYN-RNA-062,NED,Mitochondrial metabolism,0.0028923438874830266
+SYN-RNA-062,NED,Oxidative stress and ferroptosis,-0.05871874673064393
+SYN-RNA-062,NED,MAPK signaling,0.3298655324432508
+SYN-RNA-062,NED,PI3K AKT signaling,0.3744417607720041
+SYN-RNA-062,NED,Thyroid differentiation and iodine metabolism,-0.18901195614221022
+SYN-RNA-062,NED,EMT and invasion,0.7750314921106534
+SYN-RNA-062,NED,Inflammation and interferon response,0.3752058507688001
+SYN-RNA-063,NED,Mitochondrial metabolism,-0.07730792902476716
+SYN-RNA-063,NED,Oxidative stress and ferroptosis,0.5052364757484326
+SYN-RNA-063,NED,MAPK signaling,0.40128242173812334
+SYN-RNA-063,NED,PI3K AKT signaling,-0.4536242270495963
+SYN-RNA-063,NED,Thyroid differentiation and iodine metabolism,0.4327598593730123
+SYN-RNA-063,NED,EMT and invasion,0.13343706314001572
+SYN-RNA-063,NED,Inflammation and interferon response,-0.20228018934426908
+SYN-RNA-064,NED,Mitochondrial metabolism,0.18643844278339103
+SYN-RNA-064,NED,Oxidative stress and ferroptosis,-0.35943031372109124
+SYN-RNA-064,NED,MAPK signaling,0.3867177575797009
+SYN-RNA-064,NED,PI3K AKT signaling,0.3572352182540652
+SYN-RNA-064,NED,Thyroid differentiation and iodine metabolism,-0.38906543966456586
+SYN-RNA-064,NED,EMT and invasion,-0.5811614115105411
+SYN-RNA-064,NED,Inflammation and interferon response,0.007544224169887318
+SYN-RNA-065,NED,Mitochondrial metabolism,0.19050117743685652
+SYN-RNA-065,NED,Oxidative stress and ferroptosis,0.4832887181671698
+SYN-RNA-065,NED,MAPK signaling,-0.10105521793445071
+SYN-RNA-065,NED,PI3K AKT signaling,0.20435944733396863
+SYN-RNA-065,NED,Thyroid differentiation and iodine metabolism,0.21884562774324753
+SYN-RNA-065,NED,EMT and invasion,0.37295714676227193
+SYN-RNA-065,NED,Inflammation and interferon response,0.06050724417489154
+SYN-RNA-066,NED,Mitochondrial metabolism,-0.856542391732134
+SYN-RNA-066,NED,Oxidative stress and ferroptosis,-0.19509354924725303
+SYN-RNA-066,NED,MAPK signaling,0.6773632782768896
+SYN-RNA-066,NED,PI3K AKT signaling,-0.49123439462163593
+SYN-RNA-066,NED,Thyroid differentiation and iodine metabolism,-0.5024151653840891
+SYN-RNA-066,NED,EMT and invasion,0.29269603225910296
+SYN-RNA-066,NED,Inflammation and interferon response,0.18762854753349356
+SYN-RNA-067,NED,Mitochondrial metabolism,0.01229856415676601
+SYN-RNA-067,NED,Oxidative stress and ferroptosis,-0.4448029445139413
+SYN-RNA-067,NED,MAPK signaling,-0.21070325364848214
+SYN-RNA-067,NED,PI3K AKT signaling,-0.6919965493842892
+SYN-RNA-067,NED,Thyroid differentiation and iodine metabolism,0.15081248715984943
+SYN-RNA-067,NED,EMT and invasion,0.20539107389400968
+SYN-RNA-067,NED,Inflammation and interferon response,0.45032715184312894
+SYN-RNA-068,NED,Mitochondrial metabolism,0.5968594103544023
+SYN-RNA-068,NED,Oxidative stress and ferroptosis,-0.26813472611988226
+SYN-RNA-068,NED,MAPK signaling,-0.13469499629282342
+SYN-RNA-068,NED,PI3K AKT signaling,0.4382846425117024
+SYN-RNA-068,NED,Thyroid differentiation and iodine metabolism,-0.33041117160355876
+SYN-RNA-068,NED,EMT and invasion,0.41847743005301846
+SYN-RNA-068,NED,Inflammation and interferon response,1.0520379078307491
+SYN-RNA-069,NED,Mitochondrial metabolism,-0.24967963468458734
+SYN-RNA-069,NED,Oxidative stress and ferroptosis,0.09977181139019585
+SYN-RNA-069,NED,MAPK signaling,0.8033364575833213
+SYN-RNA-069,NED,PI3K AKT signaling,-0.0789074204065745
+SYN-RNA-069,NED,Thyroid differentiation and iodine metabolism,-0.003283056827364706
+SYN-RNA-069,NED,EMT and invasion,-0.03937838302463228
+SYN-RNA-069,NED,Inflammation and interferon response,-0.3237801790625025
+SYN-RNA-070,NED,Mitochondrial metabolism,-0.5229608859852324
+SYN-RNA-070,NED,Oxidative stress and ferroptosis,-0.4509513057679193
+SYN-RNA-070,NED,MAPK signaling,-0.34776632262605495
+SYN-RNA-070,NED,PI3K AKT signaling,-0.2258092861503789
+SYN-RNA-070,NED,Thyroid differentiation and iodine metabolism,-0.6125398994556488
+SYN-RNA-070,NED,EMT and invasion,-0.34010648653251996
+SYN-RNA-070,NED,Inflammation and interferon response,-0.7404433668289716
+SYN-RNA-071,NED,Mitochondrial metabolism,-0.4849547149982574
+SYN-RNA-071,NED,Oxidative stress and ferroptosis,0.18019984705451844
+SYN-RNA-071,NED,MAPK signaling,0.04646333974216301
+SYN-RNA-071,NED,PI3K AKT signaling,-0.7434940427921054
+SYN-RNA-071,NED,Thyroid differentiation and iodine metabolism,-0.5355145182429821
+SYN-RNA-071,NED,EMT and invasion,0.2897115178856586
+SYN-RNA-071,NED,Inflammation and interferon response,-0.3629241353380365
+SYN-RNA-072,NED,Mitochondrial metabolism,0.8975249297968658
+SYN-RNA-072,NED,Oxidative stress and ferroptosis,0.1441494892328121
+SYN-RNA-072,NED,MAPK signaling,-0.15944477712437718
+SYN-RNA-072,NED,PI3K AKT signaling,0.10447182326373895
+SYN-RNA-072,NED,Thyroid differentiation and iodine metabolism,0.112171887079704
+SYN-RNA-072,NED,EMT and invasion,0.8562864658181
+SYN-RNA-072,NED,Inflammation and interferon response,0.29528611597784704
+SYN-RNA-073,NED,Mitochondrial metabolism,-0.5272228854271969
+SYN-RNA-073,NED,Oxidative stress and ferroptosis,0.36609193614723146
+SYN-RNA-073,NED,MAPK signaling,0.24342876903432809
+SYN-RNA-073,NED,PI3K AKT signaling,-0.13977531043776753
+SYN-RNA-073,NED,Thyroid differentiation and iodine metabolism,-0.33448108657148523
+SYN-RNA-073,NED,EMT and invasion,0.1326988269616187
+SYN-RNA-073,NED,Inflammation and interferon response,-0.13871018818703434
+SYN-RNA-074,NED,Mitochondrial metabolism,-0.859479690685742
+SYN-RNA-074,NED,Oxidative stress and ferroptosis,-0.021403984974616035
+SYN-RNA-074,NED,MAPK signaling,-0.8612009913113393
+SYN-RNA-074,NED,PI3K AKT signaling,-0.03390726421650775
+SYN-RNA-074,NED,Thyroid differentiation and iodine metabolism,0.13840353950670156
+SYN-RNA-074,NED,EMT and invasion,-0.8095244827868063
+SYN-RNA-074,NED,Inflammation and interferon response,0.27942215886959804
+SYN-RNA-075,NED,Mitochondrial metabolism,-0.5942637204393604
+SYN-RNA-075,NED,Oxidative stress and ferroptosis,-0.5220781406047239
+SYN-RNA-075,NED,MAPK signaling,0.6826761612798777
+SYN-RNA-075,NED,PI3K AKT signaling,-0.915603483074317
+SYN-RNA-075,NED,Thyroid differentiation and iodine metabolism,-0.41416417141779704
+SYN-RNA-075,NED,EMT and invasion,-0.7101152050623627
+SYN-RNA-075,NED,Inflammation and interferon response,-0.033455759782927905
+SYN-RNA-076,NED,Mitochondrial metabolism,0.19233098292510004
+SYN-RNA-076,NED,Oxidative stress and ferroptosis,-0.30940552101140595
+SYN-RNA-076,NED,MAPK signaling,-0.09433393468232315
+SYN-RNA-076,NED,PI3K AKT signaling,-0.1322261608972644
+SYN-RNA-076,NED,Thyroid differentiation and iodine metabolism,0.09271379051704276
+SYN-RNA-076,NED,EMT and invasion,0.2588869903271012
+SYN-RNA-076,NED,Inflammation and interferon response,-0.15403082936174528
+SYN-RNA-077,NED,Mitochondrial metabolism,-0.03601179856120694
+SYN-RNA-077,NED,Oxidative stress and ferroptosis,0.8678291179517501
+SYN-RNA-077,NED,MAPK signaling,-1.0322228029450253
+SYN-RNA-077,NED,PI3K AKT signaling,-0.4146432920363641
+SYN-RNA-077,NED,Thyroid differentiation and iodine metabolism,0.6631245845927829
+SYN-RNA-077,NED,EMT and invasion,-0.7070612335038108
+SYN-RNA-077,NED,Inflammation and interferon response,-0.42146244691900336
+SYN-RNA-078,NED,Mitochondrial metabolism,-0.30505051943421796
+SYN-RNA-078,NED,Oxidative stress and ferroptosis,0.04494026125395624
+SYN-RNA-078,NED,MAPK signaling,-0.020746777400939442
+SYN-RNA-078,NED,PI3K AKT signaling,-0.27821777911003215
+SYN-RNA-078,NED,Thyroid differentiation and iodine metabolism,-0.47553484621540415
+SYN-RNA-078,NED,EMT and invasion,0.1325795195456288
+SYN-RNA-078,NED,Inflammation and interferon response,-0.4485385605692037
+SYN-RNA-079,NED,Mitochondrial metabolism,-0.056787576584157104
+SYN-RNA-079,NED,Oxidative stress and ferroptosis,-0.6033860675650612
+SYN-RNA-079,NED,MAPK signaling,0.11404028046698111
+SYN-RNA-079,NED,PI3K AKT signaling,0.4067941400940916
+SYN-RNA-079,NED,Thyroid differentiation and iodine metabolism,0.3778904308918518
+SYN-RNA-079,NED,EMT and invasion,-0.28561922001288104
+SYN-RNA-079,NED,Inflammation and interferon response,0.1670130162909839
+SYN-RNA-080,NED,Mitochondrial metabolism,-0.6002233935403235
+SYN-RNA-080,NED,Oxidative stress and ferroptosis,-0.17447100450198588
+SYN-RNA-080,NED,MAPK signaling,-0.2232296238532843
+SYN-RNA-080,NED,PI3K AKT signaling,0.4671623405023116
+SYN-RNA-080,NED,Thyroid differentiation and iodine metabolism,-0.21511284375950038
+SYN-RNA-080,NED,EMT and invasion,0.11216107293965287
+SYN-RNA-080,NED,Inflammation and interferon response,0.09000366978195735
+SYN-RNA-081,NED,Mitochondrial metabolism,-0.8129739473151334
+SYN-RNA-081,NED,Oxidative stress and ferroptosis,0.05376917598625212
+SYN-RNA-081,NED,MAPK signaling,0.38396316831715427
+SYN-RNA-081,NED,PI3K AKT signaling,0.39814910821604227
+SYN-RNA-081,NED,Thyroid differentiation and iodine metabolism,-0.4358904518696069
+SYN-RNA-081,NED,EMT and invasion,-0.5691468860172636
+SYN-RNA-081,NED,Inflammation and interferon response,0.21426170380924647
+SYN-RNA-082,NED,Mitochondrial metabolism,0.32337551479719323
+SYN-RNA-082,NED,Oxidative stress and ferroptosis,0.3377015400654366
+SYN-RNA-082,NED,MAPK signaling,0.1541941575157432
+SYN-RNA-082,NED,PI3K AKT signaling,0.35460573522554345
+SYN-RNA-082,NED,Thyroid differentiation and iodine metabolism,-0.10165576569627836
+SYN-RNA-082,NED,EMT and invasion,0.18663639039475163
+SYN-RNA-082,NED,Inflammation and interferon response,-0.14032666540996133
+SYN-RNA-083,NED,Mitochondrial metabolism,0.16967826895984944
+SYN-RNA-083,NED,Oxidative stress and ferroptosis,-0.3415378419747361
+SYN-RNA-083,NED,MAPK signaling,0.008635501447870604
+SYN-RNA-083,NED,PI3K AKT signaling,0.0826717561024925
+SYN-RNA-083,NED,Thyroid differentiation and iodine metabolism,0.6022806499873894
+SYN-RNA-083,NED,EMT and invasion,0.7917778660275474
+SYN-RNA-083,NED,Inflammation and interferon response,0.37899027871174473
+SYN-RNA-084,NED,Mitochondrial metabolism,-0.7786083775489908
+SYN-RNA-084,NED,Oxidative stress and ferroptosis,-0.5378035756614475
+SYN-RNA-084,NED,MAPK signaling,-0.642583181872718
+SYN-RNA-084,NED,PI3K AKT signaling,-0.09553450374657753
+SYN-RNA-084,NED,Thyroid differentiation and iodine metabolism,0.02298116032327493
+SYN-RNA-084,NED,EMT and invasion,-0.4046025988012856
+SYN-RNA-084,NED,Inflammation and interferon response,0.008731272620000504
+SYN-RNA-085,NED,Mitochondrial metabolism,0.0884861977000845
+SYN-RNA-085,NED,Oxidative stress and ferroptosis,-0.40446085109384905
+SYN-RNA-085,NED,MAPK signaling,-0.5345348608524646
+SYN-RNA-085,NED,PI3K AKT signaling,-0.660248190477128
+SYN-RNA-085,NED,Thyroid differentiation and iodine metabolism,-0.1092418413345404
+SYN-RNA-085,NED,EMT and invasion,-0.7414210523856914
+SYN-RNA-085,NED,Inflammation and interferon response,-0.35580255141656275
+SYN-RNA-086,NED,Mitochondrial metabolism,-0.028390990434183805
+SYN-RNA-086,NED,Oxidative stress and ferroptosis,-0.07920625288958266
+SYN-RNA-086,NED,MAPK signaling,0.3190918135813171
+SYN-RNA-086,NED,PI3K AKT signaling,0.3572420014419793
+SYN-RNA-086,NED,Thyroid differentiation and iodine metabolism,0.4621472942528916
+SYN-RNA-086,NED,EMT and invasion,0.45746198832694673
+SYN-RNA-086,NED,Inflammation and interferon response,0.11898510559002082
+SYN-RNA-087,NED,Mitochondrial metabolism,0.6733946575012388
+SYN-RNA-087,NED,Oxidative stress and ferroptosis,-0.5853900339600098
+SYN-RNA-087,NED,MAPK signaling,-0.5257531965597894
+SYN-RNA-087,NED,PI3K AKT signaling,0.33192816488195637
+SYN-RNA-087,NED,Thyroid differentiation and iodine metabolism,0.06414954574849097
+SYN-RNA-087,NED,EMT and invasion,0.01065730651958953
+SYN-RNA-087,NED,Inflammation and interferon response,-0.2765926152012596
+SYN-RNA-088,NED,Mitochondrial metabolism,0.6095186304944199
+SYN-RNA-088,NED,Oxidative stress and ferroptosis,0.04981926223510127
+SYN-RNA-088,NED,MAPK signaling,-0.11731209265651774
+SYN-RNA-088,NED,PI3K AKT signaling,-0.07130575138265954
+SYN-RNA-088,NED,Thyroid differentiation and iodine metabolism,1.2203975159568943
+SYN-RNA-088,NED,EMT and invasion,-0.09762145551467766
+SYN-RNA-088,NED,Inflammation and interferon response,0.23925676922367348
+SYN-RNA-089,NED,Mitochondrial metabolism,0.009267770109907352
+SYN-RNA-089,NED,Oxidative stress and ferroptosis,-0.10869441058522081
+SYN-RNA-089,NED,MAPK signaling,0.20290251779522608
+SYN-RNA-089,NED,PI3K AKT signaling,0.11185035798236748
+SYN-RNA-089,NED,Thyroid differentiation and iodine metabolism,-0.2270974379398401
+SYN-RNA-089,NED,EMT and invasion,-0.4867974893582578
+SYN-RNA-089,NED,Inflammation and interferon response,0.29513645862035376
+SYN-RNA-090,NED,Mitochondrial metabolism,-0.15211168768335734
+SYN-RNA-090,NED,Oxidative stress and ferroptosis,0.19357326238411943
+SYN-RNA-090,NED,MAPK signaling,-0.5473780974982209
+SYN-RNA-090,NED,PI3K AKT signaling,-0.043348002688284
+SYN-RNA-090,NED,Thyroid differentiation and iodine metabolism,1.0462442723115937
+SYN-RNA-090,NED,EMT and invasion,0.42821553816715174
+SYN-RNA-090,NED,Inflammation and interferon response,0.7541432142278855
+SYN-RNA-091,NED,Mitochondrial metabolism,0.11536880253776505
+SYN-RNA-091,NED,Oxidative stress and ferroptosis,0.542110638813276
+SYN-RNA-091,NED,MAPK signaling,0.133904156647288
+SYN-RNA-091,NED,PI3K AKT signaling,-0.8453600426847714
+SYN-RNA-091,NED,Thyroid differentiation and iodine metabolism,-0.0758710940586489
+SYN-RNA-091,NED,EMT and invasion,-0.3114859177480889
+SYN-RNA-091,NED,Inflammation and interferon response,-0.3228257650450548
+SYN-RNA-092,AWD,Mitochondrial metabolism,0.5123610039712714
+SYN-RNA-092,AWD,Oxidative stress and ferroptosis,-0.06168330444048942
+SYN-RNA-092,AWD,MAPK signaling,-0.024774613606088684
+SYN-RNA-092,AWD,PI3K AKT signaling,0.14941088417831147
+SYN-RNA-092,AWD,Thyroid differentiation and iodine metabolism,-0.45018022152411297
+SYN-RNA-092,AWD,EMT and invasion,-0.3190988407902257
+SYN-RNA-092,AWD,Inflammation and interferon response,0.20004674742353645
+SYN-RNA-093,AWD,Mitochondrial metabolism,-0.17918522725675923
+SYN-RNA-093,AWD,Oxidative stress and ferroptosis,-0.38799724646409217
+SYN-RNA-093,AWD,MAPK signaling,-0.65867091297075
+SYN-RNA-093,AWD,PI3K AKT signaling,-0.003019244126074803
+SYN-RNA-093,AWD,Thyroid differentiation and iodine metabolism,0.2889041997664622
+SYN-RNA-093,AWD,EMT and invasion,-0.35610199413415294
+SYN-RNA-093,AWD,Inflammation and interferon response,0.7571889956045729
+SYN-RNA-094,AWD,Mitochondrial metabolism,0.7120067791312414
+SYN-RNA-094,AWD,Oxidative stress and ferroptosis,-0.047202117526427084
+SYN-RNA-094,AWD,MAPK signaling,-0.15287790843540958
+SYN-RNA-094,AWD,PI3K AKT signaling,-0.9320651613429308
+SYN-RNA-094,AWD,Thyroid differentiation and iodine metabolism,0.3707344938935157
+SYN-RNA-094,AWD,EMT and invasion,-0.38804246015086696
+SYN-RNA-094,AWD,Inflammation and interferon response,-0.7642291703765194
+SYN-RNA-095,AWD,Mitochondrial metabolism,1.1580342024686163
+SYN-RNA-095,AWD,Oxidative stress and ferroptosis,0.10607309872768551
+SYN-RNA-095,AWD,MAPK signaling,0.08506387724806834
+SYN-RNA-095,AWD,PI3K AKT signaling,-0.10546166235260537
+SYN-RNA-095,AWD,Thyroid differentiation and iodine metabolism,-0.589842799163716
+SYN-RNA-095,AWD,EMT and invasion,-0.10112671931937436
+SYN-RNA-095,AWD,Inflammation and interferon response,-0.12895414550523643
+SYN-RNA-096,AWD,Mitochondrial metabolism,0.05193063632799304
+SYN-RNA-096,AWD,Oxidative stress and ferroptosis,0.6625931999951448
+SYN-RNA-096,AWD,MAPK signaling,-1.2034986926289901
+SYN-RNA-096,AWD,PI3K AKT signaling,0.3279068475093496
+SYN-RNA-096,AWD,Thyroid differentiation and iodine metabolism,-0.06611401673445025
+SYN-RNA-096,AWD,EMT and invasion,-0.10472835973315343
+SYN-RNA-096,AWD,Inflammation and interferon response,-0.6852208873016474
+SYN-RNA-097,AWD,Mitochondrial metabolism,0.020301709283684508
+SYN-RNA-097,AWD,Oxidative stress and ferroptosis,-0.19528356434817595
+SYN-RNA-097,AWD,MAPK signaling,0.2683442420904625
+SYN-RNA-097,AWD,PI3K AKT signaling,-0.2697237882964473
+SYN-RNA-097,AWD,Thyroid differentiation and iodine metabolism,0.7622108371671916
+SYN-RNA-097,AWD,EMT and invasion,0.3543439719340617
+SYN-RNA-097,AWD,Inflammation and interferon response,-0.4333734432835231
+SYN-RNA-098,AWD,Mitochondrial metabolism,0.14482034002909466
+SYN-RNA-098,AWD,Oxidative stress and ferroptosis,0.9795608582250579
+SYN-RNA-098,AWD,MAPK signaling,0.48595027633280174
+SYN-RNA-098,AWD,PI3K AKT signaling,-0.013742318588480955
+SYN-RNA-098,AWD,Thyroid differentiation and iodine metabolism,0.5955065651274373
+SYN-RNA-098,AWD,EMT and invasion,-0.05762038742400706
+SYN-RNA-098,AWD,Inflammation and interferon response,0.8316554104450706
+SYN-RNA-099,AWD,Mitochondrial metabolism,-0.26925219269447837
+SYN-RNA-099,AWD,Oxidative stress and ferroptosis,0.23054173590290994
+SYN-RNA-099,AWD,MAPK signaling,-0.5265782121125271
+SYN-RNA-099,AWD,PI3K AKT signaling,-0.30387177661360326
+SYN-RNA-099,AWD,Thyroid differentiation and iodine metabolism,-0.22197397192810153
+SYN-RNA-099,AWD,EMT and invasion,-0.552072058170706
+SYN-RNA-099,AWD,Inflammation and interferon response,0.832565023930541
+SYN-RNA-100,AWD,Mitochondrial metabolism,-0.5575699220910714
+SYN-RNA-100,AWD,Oxidative stress and ferroptosis,-0.01524370371144712
+SYN-RNA-100,AWD,MAPK signaling,0.2240740873885117
+SYN-RNA-100,AWD,PI3K AKT signaling,0.24541503444468266
+SYN-RNA-100,AWD,Thyroid differentiation and iodine metabolism,0.3797922310873406
+SYN-RNA-100,AWD,EMT and invasion,-0.4047129584395591
+SYN-RNA-100,AWD,Inflammation and interferon response,0.1387710170076507
+SYN-RNA-101,AWD,Mitochondrial metabolism,0.500036283318129
+SYN-RNA-101,AWD,Oxidative stress and ferroptosis,-0.7996864598546655
+SYN-RNA-101,AWD,MAPK signaling,-0.44314096302395733
+SYN-RNA-101,AWD,PI3K AKT signaling,0.013257039403858127
+SYN-RNA-101,AWD,Thyroid differentiation and iodine metabolism,0.47644216671404394
+SYN-RNA-101,AWD,EMT and invasion,-0.34622577793077314
+SYN-RNA-101,AWD,Inflammation and interferon response,0.13401275780907013
+SYN-RNA-102,AWD,Mitochondrial metabolism,0.543353968200273
+SYN-RNA-102,AWD,Oxidative stress and ferroptosis,-0.8623516718864337
+SYN-RNA-102,AWD,MAPK signaling,0.9172656070950127
+SYN-RNA-102,AWD,PI3K AKT signaling,0.3128210354578846
+SYN-RNA-102,AWD,Thyroid differentiation and iodine metabolism,0.488803246027388
+SYN-RNA-102,AWD,EMT and invasion,0.46610311498111123
+SYN-RNA-102,AWD,Inflammation and interferon response,-0.13313060017891284
+SYN-RNA-103,AWD,Mitochondrial metabolism,0.7709058078610297
+SYN-RNA-103,AWD,Oxidative stress and ferroptosis,0.04466592091779378
+SYN-RNA-103,AWD,MAPK signaling,0.8806101219584257
+SYN-RNA-103,AWD,PI3K AKT signaling,0.26616589969737503
+SYN-RNA-103,AWD,Thyroid differentiation and iodine metabolism,-0.9935839713839257
+SYN-RNA-103,AWD,EMT and invasion,-0.1313372244556252
+SYN-RNA-103,AWD,Inflammation and interferon response,0.5433168044483416
+SYN-RNA-104,AWD,Mitochondrial metabolism,-0.5722181923224496
+SYN-RNA-104,AWD,Oxidative stress and ferroptosis,-0.13338180252048115
+SYN-RNA-104,AWD,MAPK signaling,0.3339452870723412
+SYN-RNA-104,AWD,PI3K AKT signaling,-0.2555964724457675
+SYN-RNA-104,AWD,Thyroid differentiation and iodine metabolism,-0.20014955595869546
+SYN-RNA-104,AWD,EMT and invasion,-0.25531784941336483
+SYN-RNA-104,AWD,Inflammation and interferon response,-0.6769019161065135
+SYN-RNA-105,AWD,Mitochondrial metabolism,-0.11344584489587115
+SYN-RNA-105,AWD,Oxidative stress and ferroptosis,0.2588787318002552
+SYN-RNA-105,AWD,MAPK signaling,0.33526730853491343
+SYN-RNA-105,AWD,PI3K AKT signaling,-0.30277151031317756
+SYN-RNA-105,AWD,Thyroid differentiation and iodine metabolism,0.21652480247330305
+SYN-RNA-105,AWD,EMT and invasion,-0.9816855573510039
+SYN-RNA-105,AWD,Inflammation and interferon response,0.28208006359858406
+SYN-RNA-106,AWD,Mitochondrial metabolism,-0.7397468072235432
+SYN-RNA-106,AWD,Oxidative stress and ferroptosis,0.6215652936974125
+SYN-RNA-106,AWD,MAPK signaling,-1.1567370159071237
+SYN-RNA-106,AWD,PI3K AKT signaling,-0.4067543834163014
+SYN-RNA-106,AWD,Thyroid differentiation and iodine metabolism,0.5537352226587045
+SYN-RNA-106,AWD,EMT and invasion,0.6104931453268543
+SYN-RNA-106,AWD,Inflammation and interferon response,-0.033107230949720956
+SYN-RNA-107,AWD,Mitochondrial metabolism,0.4313459113604858
+SYN-RNA-107,AWD,Oxidative stress and ferroptosis,0.03029546633104363
+SYN-RNA-107,AWD,MAPK signaling,-0.04513526481634474
+SYN-RNA-107,AWD,PI3K AKT signaling,-0.8700301900860195
+SYN-RNA-107,AWD,Thyroid differentiation and iodine metabolism,0.2184966223955156
+SYN-RNA-107,AWD,EMT and invasion,-0.2794995241699465
+SYN-RNA-107,AWD,Inflammation and interferon response,0.09759100462258193
+SYN-RNA-108,AWD,Mitochondrial metabolism,-0.5796850917735551
+SYN-RNA-108,AWD,Oxidative stress and ferroptosis,0.7585139056841955
+SYN-RNA-108,AWD,MAPK signaling,-0.07364507839959875
+SYN-RNA-108,AWD,PI3K AKT signaling,-0.37197720029121223
+SYN-RNA-108,AWD,Thyroid differentiation and iodine metabolism,0.7775067737498336
+SYN-RNA-108,AWD,EMT and invasion,-0.4068005395075385
+SYN-RNA-108,AWD,Inflammation and interferon response,0.03170396544766945
+SYN-RNA-109,AWD,Mitochondrial metabolism,-0.13525742890312648
+SYN-RNA-109,AWD,Oxidative stress and ferroptosis,-0.09839963343745048
+SYN-RNA-109,AWD,MAPK signaling,-0.30205526017357287
+SYN-RNA-109,AWD,PI3K AKT signaling,0.06079791531169844
+SYN-RNA-109,AWD,Thyroid differentiation and iodine metabolism,-0.3548321145784741
+SYN-RNA-109,AWD,EMT and invasion,0.5242682824847327
+SYN-RNA-109,AWD,Inflammation and interferon response,-0.8911024361102462
+SYN-RNA-110,AWD,Mitochondrial metabolism,-0.022812598795727723
+SYN-RNA-110,AWD,Oxidative stress and ferroptosis,-0.2941183039815798
+SYN-RNA-110,AWD,MAPK signaling,0.7781898776239962
+SYN-RNA-110,AWD,PI3K AKT signaling,0.36139065943822546
+SYN-RNA-110,AWD,Thyroid differentiation and iodine metabolism,0.34455886646577294
+SYN-RNA-110,AWD,EMT and invasion,0.009444798644109695
+SYN-RNA-110,AWD,Inflammation and interferon response,0.2857047527473786
+SYN-RNA-111,AWD,Mitochondrial metabolism,-0.24491870943572824
+SYN-RNA-111,AWD,Oxidative stress and ferroptosis,0.23598860694032636
+SYN-RNA-111,AWD,MAPK signaling,-0.048320989900220844
+SYN-RNA-111,AWD,PI3K AKT signaling,0.29907747981210714
+SYN-RNA-111,AWD,Thyroid differentiation and iodine metabolism,-0.16902404252631656
+SYN-RNA-111,AWD,EMT and invasion,-0.7026563490039281
+SYN-RNA-111,AWD,Inflammation and interferon response,-0.025353424466836656
+SYN-RNA-112,AWD,Mitochondrial metabolism,0.6908126813601184
+SYN-RNA-112,AWD,Oxidative stress and ferroptosis,-0.381142541473263
+SYN-RNA-112,AWD,MAPK signaling,-0.14900251395497174
+SYN-RNA-112,AWD,PI3K AKT signaling,0.0229272007062149
+SYN-RNA-112,AWD,Thyroid differentiation and iodine metabolism,-0.2500009772333649
+SYN-RNA-112,AWD,EMT and invasion,0.2480016070422925
+SYN-RNA-112,AWD,Inflammation and interferon response,-0.2983107515169475
+SYN-RNA-113,AWD,Mitochondrial metabolism,0.1686613561256799
+SYN-RNA-113,AWD,Oxidative stress and ferroptosis,-0.3772419556895127
+SYN-RNA-113,AWD,MAPK signaling,-0.580269029452481
+SYN-RNA-113,AWD,PI3K AKT signaling,0.15210350197020178
+SYN-RNA-113,AWD,Thyroid differentiation and iodine metabolism,-0.10356495500162705
+SYN-RNA-113,AWD,EMT and invasion,-0.49008354002024995
+SYN-RNA-113,AWD,Inflammation and interferon response,0.22124761196318862
+SYN-RNA-114,AWD,Mitochondrial metabolism,0.7776757257624318
+SYN-RNA-114,AWD,Oxidative stress and ferroptosis,0.3072682721009101
+SYN-RNA-114,AWD,MAPK signaling,-0.46503944661879726
+SYN-RNA-114,AWD,PI3K AKT signaling,0.40647476992105147
+SYN-RNA-114,AWD,Thyroid differentiation and iodine metabolism,0.36985987593241393
+SYN-RNA-114,AWD,EMT and invasion,0.1598112953347062
+SYN-RNA-114,AWD,Inflammation and interferon response,-0.7486733239867445
+SYN-RNA-115,AWD,Mitochondrial metabolism,-0.11096688885371292
+SYN-RNA-115,AWD,Oxidative stress and ferroptosis,-0.306257339056651
+SYN-RNA-115,AWD,MAPK signaling,-0.6192053902489295
+SYN-RNA-115,AWD,PI3K AKT signaling,0.27217408766667534
+SYN-RNA-115,AWD,Thyroid differentiation and iodine metabolism,0.1545814984422066
+SYN-RNA-115,AWD,EMT and invasion,0.42964823496555876
+SYN-RNA-115,AWD,Inflammation and interferon response,0.027196498628566584
+SYN-RNA-116,AWD,Mitochondrial metabolism,0.9750631043935513
+SYN-RNA-116,AWD,Oxidative stress and ferroptosis,-0.7365557900758035
+SYN-RNA-116,AWD,MAPK signaling,-0.5518120606487652
+SYN-RNA-116,AWD,PI3K AKT signaling,0.37502403078574365
+SYN-RNA-116,AWD,Thyroid differentiation and iodine metabolism,0.6576902571580017
+SYN-RNA-116,AWD,EMT and invasion,0.045847195699964656
+SYN-RNA-116,AWD,Inflammation and interferon response,0.1231030046244361
+SYN-RNA-117,AWD,Mitochondrial metabolism,-0.059102484702373254
+SYN-RNA-117,AWD,Oxidative stress and ferroptosis,-1.2036553950039615
+SYN-RNA-117,AWD,MAPK signaling,-0.13128324158640955
+SYN-RNA-117,AWD,PI3K AKT signaling,-0.15161497210698682
+SYN-RNA-117,AWD,Thyroid differentiation and iodine metabolism,0.08627754026383735
+SYN-RNA-117,AWD,EMT and invasion,-0.8126877447768747
+SYN-RNA-117,AWD,Inflammation and interferon response,0.04508918566837606
+SYN-RNA-118,AWD,Mitochondrial metabolism,-0.2818123001785064
+SYN-RNA-118,AWD,Oxidative stress and ferroptosis,0.14900951329314915
+SYN-RNA-118,AWD,MAPK signaling,-0.025713548427596
+SYN-RNA-118,AWD,PI3K AKT signaling,0.0775729275247073
+SYN-RNA-118,AWD,Thyroid differentiation and iodine metabolism,-0.029369024265590973
+SYN-RNA-118,AWD,EMT and invasion,0.23697376572959453
+SYN-RNA-118,AWD,Inflammation and interferon response,0.5050470862936878
+SYN-RNA-119,AWD,Mitochondrial metabolism,0.3409747335564841
+SYN-RNA-119,AWD,Oxidative stress and ferroptosis,0.06894080869732701
+SYN-RNA-119,AWD,MAPK signaling,0.03462014965728101
+SYN-RNA-119,AWD,PI3K AKT signaling,0.33506831703372675
+SYN-RNA-119,AWD,Thyroid differentiation and iodine metabolism,0.34204747627510373
+SYN-RNA-119,AWD,EMT and invasion,0.5952167743376748
+SYN-RNA-119,AWD,Inflammation and interferon response,0.25455717320398835
+SYN-RNA-120,AWD,Mitochondrial metabolism,0.032620287511957266
+SYN-RNA-120,AWD,Oxidative stress and ferroptosis,-0.033723950400282504
+SYN-RNA-120,AWD,MAPK signaling,0.369031103035179
+SYN-RNA-120,AWD,PI3K AKT signaling,0.08969278966366727
+SYN-RNA-120,AWD,Thyroid differentiation and iodine metabolism,0.6433095004740552
+SYN-RNA-120,AWD,EMT and invasion,0.14255697968484574
+SYN-RNA-120,AWD,Inflammation and interferon response,-0.057474222068252326
+SYN-RNA-121,AWD,Mitochondrial metabolism,-0.009959459884083366
+SYN-RNA-121,AWD,Oxidative stress and ferroptosis,-0.21410582706732117
+SYN-RNA-121,AWD,MAPK signaling,0.5339832390363726
+SYN-RNA-121,AWD,PI3K AKT signaling,1.2016466283466456
+SYN-RNA-121,AWD,Thyroid differentiation and iodine metabolism,0.23603914207417262
+SYN-RNA-121,AWD,EMT and invasion,-0.46722315890505495
+SYN-RNA-121,AWD,Inflammation and interferon response,-0.27783156481710203
+SYN-RNA-122,AWD,Mitochondrial metabolism,0.9333176947760093
+SYN-RNA-122,AWD,Oxidative stress and ferroptosis,-0.47069141299676565
+SYN-RNA-122,AWD,MAPK signaling,-0.039553244491218886
+SYN-RNA-122,AWD,PI3K AKT signaling,0.23953256990697355
+SYN-RNA-122,AWD,Thyroid differentiation and iodine metabolism,0.540571837905746
+SYN-RNA-122,AWD,EMT and invasion,0.20455334385080715
+SYN-RNA-122,AWD,Inflammation and interferon response,0.3905045964485865
+SYN-RNA-123,AWD,Mitochondrial metabolism,0.005040785098970754
+SYN-RNA-123,AWD,Oxidative stress and ferroptosis,0.12060942497675178
+SYN-RNA-123,AWD,MAPK signaling,0.3374989302445174
+SYN-RNA-123,AWD,PI3K AKT signaling,0.45427297160140234
+SYN-RNA-123,AWD,Thyroid differentiation and iodine metabolism,0.13651927906063865
+SYN-RNA-123,AWD,EMT and invasion,0.2321746602993723
+SYN-RNA-123,AWD,Inflammation and interferon response,0.6437223741492911
+SYN-RNA-124,AWD,Mitochondrial metabolism,0.2736070425706379
+SYN-RNA-124,AWD,Oxidative stress and ferroptosis,0.07472534545727412
+SYN-RNA-124,AWD,MAPK signaling,0.015100494011334346
+SYN-RNA-124,AWD,PI3K AKT signaling,-0.13531325109369896
+SYN-RNA-124,AWD,Thyroid differentiation and iodine metabolism,-0.5504558349985857
+SYN-RNA-124,AWD,EMT and invasion,0.20351110116753776
+SYN-RNA-124,AWD,Inflammation and interferon response,-0.6350176892179372
+SYN-RNA-125,AWD,Mitochondrial metabolism,-0.8891084424152974
+SYN-RNA-125,AWD,Oxidative stress and ferroptosis,0.03754906685479978
+SYN-RNA-125,AWD,MAPK signaling,-0.5153987068425185
+SYN-RNA-125,AWD,PI3K AKT signaling,0.612967200159518
+SYN-RNA-125,AWD,Thyroid differentiation and iodine metabolism,-0.4664485832311734
+SYN-RNA-125,AWD,EMT and invasion,-0.031022073680259457
+SYN-RNA-125,AWD,Inflammation and interferon response,0.008206646548689663
+SYN-RNA-126,AWD,Mitochondrial metabolism,-0.13660838255136187
+SYN-RNA-126,AWD,Oxidative stress and ferroptosis,0.38683638204375453
+SYN-RNA-126,AWD,MAPK signaling,-0.14850335747932888
+SYN-RNA-126,AWD,PI3K AKT signaling,-0.32665044924928427
+SYN-RNA-126,AWD,Thyroid differentiation and iodine metabolism,0.011870611833625368
+SYN-RNA-126,AWD,EMT and invasion,0.41654386012367534
+SYN-RNA-126,AWD,Inflammation and interferon response,-0.3815706211829103
+SYN-RNA-127,AWD,Mitochondrial metabolism,0.6362378436505853
+SYN-RNA-127,AWD,Oxidative stress and ferroptosis,-0.795407396081804
+SYN-RNA-127,AWD,MAPK signaling,-0.8115208617959733
+SYN-RNA-127,AWD,PI3K AKT signaling,-0.29629292252131734
+SYN-RNA-127,AWD,Thyroid differentiation and iodine metabolism,0.5098385951280783
+SYN-RNA-127,AWD,EMT and invasion,0.39852950879355303
+SYN-RNA-127,AWD,Inflammation and interferon response,0.3126647566186729
+SYN-RNA-128,AWD,Mitochondrial metabolism,0.4901267462491263
+SYN-RNA-128,AWD,Oxidative stress and ferroptosis,0.01787455166917966
+SYN-RNA-128,AWD,MAPK signaling,0.02643104869222737
+SYN-RNA-128,AWD,PI3K AKT signaling,0.03285827717126301
+SYN-RNA-128,AWD,Thyroid differentiation and iodine metabolism,-0.7617700909510632
+SYN-RNA-128,AWD,EMT and invasion,-0.21007356906323263
+SYN-RNA-128,AWD,Inflammation and interferon response,-0.1686559159525219
+SYN-RNA-129,AWD,Mitochondrial metabolism,0.4111463880217265
+SYN-RNA-129,AWD,Oxidative stress and ferroptosis,0.15432021152835693
+SYN-RNA-129,AWD,MAPK signaling,0.46260384028792667
+SYN-RNA-129,AWD,PI3K AKT signaling,-0.13579259344636752
+SYN-RNA-129,AWD,Thyroid differentiation and iodine metabolism,0.27349463418485515
+SYN-RNA-129,AWD,EMT and invasion,-0.4269227986163192
+SYN-RNA-129,AWD,Inflammation and interferon response,0.4526576095306499
+SYN-RNA-130,AWD,Mitochondrial metabolism,-0.42197569585896355
+SYN-RNA-130,AWD,Oxidative stress and ferroptosis,0.29126100756256623
+SYN-RNA-130,AWD,MAPK signaling,-0.9958908538932846
+SYN-RNA-130,AWD,PI3K AKT signaling,0.34742818747827153
+SYN-RNA-130,AWD,Thyroid differentiation and iodine metabolism,-1.2630198823630696
+SYN-RNA-130,AWD,EMT and invasion,-0.4534506608890868
+SYN-RNA-130,AWD,Inflammation and interferon response,0.19628170108674778

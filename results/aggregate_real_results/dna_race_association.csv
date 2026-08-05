@@ -1,0 +1,2 @@
+comparison,test,p_value,interpretation
+Black vs White MAPK molecular-group distribution,Fisher exact,0.000583,Relatively more RAS-hotspot and less BRAF V600E signal among Black/African American patients; adjusted modeling needed

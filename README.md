@@ -1,939 +1,380 @@
-# Thyroid Cancer Multi-Omics Analysis
+# Thyroid Cancer Multi-Omics: Clinical Covariates, Transcriptomic Programs, Somatic Drivers, and Precision-Oncology Integration
 
-**Translational bioinformatics framework integrating somatic genomics, RNA-seq, clinical phenotype, oncogenic driver architecture, transcriptional programs, and inflammatory biology in thyroid cancer.**
+**Expanded technical portfolio case study of non-medullary thyroid cancer integrating clinical phenotype engineering, covariate-adjusted RNA-seq, pathway/signaling analysis, inflammatory programs, somatic driver architecture, demographic associations, and staged DNA–RNA integration.**
 
-## Overview
+## Why this repository exists
 
-This project develops an integrated computational framework for investigating molecular heterogeneity in thyroid cancer using matched clinical, DNA, and RNA data.
+This project is not a single differential-expression analysis. It was designed around four linked precision-oncology questions:
 
-The analysis was designed around several related questions:
+1. **Sociodemographic genomic disparities** — do somatic drivers, molecular groups, pathway alterations, and mutation burden differ by race, age, sex, or disease status?
+2. **Immune and inflammasome architecture** — do inflammatory/immune programs differ by AWD/NED, autoimmune thyroiditis, or demographics?
+3. **Prognostic pathway stratification** — are MAPK, PI3K/AKT/mTOR, stress-response, and other tumor programs associated with AWD versus NED?
+4. **Multi-omics integration / validation** — do DNA driver states map to RNA phenotypes, and can major findings be compared with TCGA-THCA after appropriate harmonization?
 
-1. Which somatic driver alterations characterize the cohort?
-2. Does driver architecture differ across demographic or clinical groups?
-3. Are tumors with **active disease (AWD)** transcriptionally distinct from tumors with **no evidence of disease (NED)**?
-4. Do thyroid differentiation, MAPK, PI3K–AKT, metabolic, inflammatory, and stress-response programs vary with disease status?
-5. Is inflammasome activity associated with persistent disease after accounting for clinical and demographic covariates?
-6. Can DNA-defined oncogenic states be integrated with RNA expression to identify biologically coherent molecular phenotypes?
+## Real project scale
 
-The repository contains a **sanitized and reproducible implementation** of the analytical architecture. No patient-level clinical records, proprietary molecular data, PHI, internal sample identifiers, or restricted institutional files are included.
+| Layer | Aggregate real project value |
+|---|---:|
+| Final non-medullary RNA AWD/NED cohort | **130** |
+| NED | **91** |
+| AWD | **39** |
+| RNA samples with reported race | **107** |
+| Genes tested | **24,364** |
+| DNA MAF samples | **139** |
+| DNA samples with clinical metadata | **121** |
+| DNA AWD/NED subset | **101** |
+| Low-depth DNA samples flagged | **20** |
 
----
-
-# Scientific Motivation
-
-Thyroid tumors are frequently driven by alterations affecting the MAPK and PI3K–AKT pathways, but tumors carrying related oncogenic drivers can nevertheless exhibit substantial transcriptional and clinical heterogeneity.
-
-This project therefore treats the molecular phenotype as a combination of:
-
-```text
-somatic driver architecture
-          +
-transcriptional state
-          +
-pathway activity
-          +
-clinical phenotype
-          ↓
-integrated tumor biology
-```
-
-Rather than analyzing DNA and RNA independently, the long-term goal is to determine whether specific genomic alterations correspond to transcriptional programs associated with persistent or recurrent disease.
-
----
-
-# Analysis Architecture
+## End-to-end architecture
 
 ```text
-                    CLINICAL DATA
-                         │
-                         ▼
-                Cohort harmonization
-                         │
-             ┌───────────┴───────────┐
-             │                       │
-             ▼                       ▼
-       SOMATIC DNA                RNA-seq
-             │                       │
-      Variant QC / calls        Salmon counts
-             │                       │
-     Driver reconciliation      Count filtering
-             │                       │
-  Canonical hotspot logic          DESeq2
-             │                       │
-     Patient-level drivers          VST
-             │                       │
-       MAPK grouping          ┌──────┴──────┐
-             │                │             │
-             │               PCA     Differential
-             │                              expression
-             │                                │
-             │                         Program analysis
-             │                                │
-             │                         Inflammasome
-             │                                │
-             └──────────────┬─────────────────┘
-                            ▼
-                    DNA–RNA integration
-                            │
-                            ▼
-              Translational interpretation
+Clinical metadata
+AWD/NED + race + age + sex + histology + thyroiditis evidence
+                           |
+             cohort / endpoint harmonization
+                           |
+             +-------------+-------------+
+             |                           |
+          RNA-seq                        DNA
+     Salmon gene counts            Funcotator MAFs
+             |                           |
+    count QC / filtering          variant QC / reconciliation
+             |                           |
+      DESeq2 adjusted model        curated driver layer
+ age + sex + disease status             |
+             |                   patient alteration matrix
+        VST / PCA                       |
+             |                    MAPK / PI3K / repair
+      gene-level effects                |
+             |                   clinical exact models
+  Hallmark / GO / KEGG / Reactome       |
+             |                           |
+ thyroid + stress + immune programs     |
+             +-------------+-------------+
+                           |
+                   matched DNA–RNA
+                     integration
 ```
 
----
+## 1. Clinical phenotype engineering and covariates
 
-# 1. Cohort Harmonization
+The RNA analysis does not treat the clinical table as passive metadata.
 
-Clinical metadata and molecular assay identifiers were reconciled before downstream analysis.
+### Disease endpoint
+`NED` is the reference and `AWD` is the disease group of interest. Endpoint mapping is kept auditable because biochemical/structural incomplete response, recurrence, persistence, or similar labels can materially change the phenotype.
 
-The harmonization workflow includes:
+### Histology
+Histology is refined using structured fields and pathology text. Medullary thyroid cancer is excluded. A study-level covariate collapses histology to:
 
-* molecular-to-clinical sample matching;
-* disease-status normalization;
-* histologic classification;
-* demographic-variable harmonization;
-* DNA/RNA modality availability;
-* duplicate and unmatched sample detection;
-* construction of analysis-specific cohorts.
+- Papillary / Follicular / FVPTC
+- All other non-medullary
 
-The primary RNA disease-status analysis focuses on **non-medullary thyroid cancer**, because medullary thyroid carcinoma represents a biologically distinct disease arising from parafollicular C cells rather than thyroid follicular epithelial cells.
+### Demographics
+The analysis retains:
+- age as a continuous covariate;
+- age groups `<45`, `45–54`, `55–64`, `65+`;
+- a `<55` versus `55+` indicator;
+- sex;
+- harmonized race group.
 
-The primary disease comparison is:
-
-```text
-AWD = alive with disease / active disease
-NED = no evidence of disease
-```
-
-Exploratory cohorts and confirmatory analysis populations are intentionally maintained separately.
-
----
-
-# 2. RNA-seq Analysis
-
-## Input
-
-Gene-level RNA-seq abundance estimates were generated using **Salmon** and incorporated as gene-level count matrices.
-
-The analysis architecture is:
-
-```text
-Salmon gene counts
-        │
-        ▼
-sample reconciliation
-        │
-        ▼
-non-medullary analysis cohort
-        │
-        ▼
-low-count filtering
-        │
-        ▼
-DESeq2
-        │
-        ├── differential expression
-        │
-        └── BH multiple-testing correction
-        │
-        ▼
-variance-stabilizing transformation
-        │
-        ├── PCA
-        ├── visualization
-        └── transcriptional program scoring
-```
-
-## Primary differential-expression model
-
-The primary model evaluates transcriptional differences between AWD and NED:
-
-```r
-design = ~ disease_status
-```
-
-with **NED as the reference group**.
-
-DESeq2 models gene counts using a negative-binomial generalized linear model with empirical estimation of dispersion.
-
-For each gene, the analysis reports:
-
-* log2 fold change;
-* standard error;
-* Wald statistic;
-* nominal P value;
-* Benjamini–Hochberg adjusted P value.
-
-The primary multiple-testing threshold is:
-
-```text
-FDR < 0.05
-```
-
-## Race-adjusted sensitivity model
-
-Because demographic composition may correlate with molecular phenotype, a sensitivity analysis incorporates race group:
-
-```r
-design = ~ race_group + disease_status
-```
-
-This model asks whether the AWD-associated transcriptional signal remains detectable after accounting for race-group differences.
-
-The adjusted analysis is interpreted as a **robustness analysis**, rather than as a replacement for the prespecified primary model.
-
----
-
-# 3. Global Transcriptomic Structure
-
-Variance-stabilized expression values are used for principal-component analysis.
-
-```text
-raw counts
-   ↓
-DESeq2 dataset
-   ↓
-variance-stabilizing transformation
-   ↓
-PCA
-```
-
-PCA is used to evaluate:
-
-* global transcriptomic structure;
-* potential sample outliers;
-* disease-status separation;
-* demographic structure;
-* histologic heterogeneity;
-* possible technical effects.
-
-PCA is treated as an **unsupervised exploratory/QC analysis**, not as a disease classifier.
-
----
-
-# 4. AWD versus NED Transcriptional Phenotype
-
-The real project identified a broad transcriptional difference between AWD and NED tumors.
-
-The primary disease-status analysis tested approximately **24,000 expressed genes**, with several hundred genes meeting FDR significance.
-
-The strongest AWD-associated transcriptional changes included genes involved in epithelial remodeling, inflammatory signaling, metabolic adaptation, and tumor-associated cellular state.
-
-Representative genes emerging from the disease-status analysis included:
-
-```text
-IL1A
-GJB2
-GJB6
-SLC2A1
-LAMA3
-KRT15
-PKP1
-DSC3
-IL1B
-```
-
-Importantly, a substantial portion of the transcriptional signal persisted in the race-adjusted sensitivity model.
-
-This suggests that the AWD-associated RNA phenotype is not explained solely by demographic imbalance in the cohort.
-
-These results remain observational and do not establish that the identified transcriptional programs cause persistent disease.
-
----
-
-# 5. Thyroid-Relevant Transcriptional Programs
-
-In addition to genome-wide differential expression, biologically prespecified gene programs were evaluated.
-
-Programs represented in the reproducible implementation include:
-
-### Thyroid differentiation / iodine metabolism
-
-Examples:
-
-```text
-TG
-TPO
-SLC5A5
-PAX8
-NKX2-1
-FOXE1
-DIO1
-DIO2
-THRB
-```
-
-### MAPK signaling
-
-```text
-BRAF
-NRAS
-HRAS
-KRAS
-MAPK1
-MAPK3
-```
-
-### PI3K–AKT signaling
-
-```text
-PIK3CA
-PTEN
-AKT1
-MTOR
-RPS6KB1
-```
-
-### Oxidative stress / ferroptosis
-
-```text
-GPX4
-SLC7A11
-NFE2L2
-HMOX1
-TFRC
-ACSL4
-FTH1
-FTL
-```
-
-### EMT / invasion
-
-```text
-EPCAM
-VIM
-MMP9
-TGFB1
-```
-
-### Inflammation / interferon response
-
-```text
-IL1A
-IL1B
-STAT1
-CXCL9
-CXCL10
-```
-
-Program-level analyses and individual-gene analyses are deliberately separated.
-
-A pathway-level score asks whether a **coordinated transcriptional program** differs between groups, whereas gene-level differential expression asks whether a **specific transcript** differs.
-
-These are related but statistically distinct hypotheses.
-
----
-
-# 6. Inflammasome Analysis
-
-Inflammatory signaling was evaluated as a focused biological hypothesis.
-
-The candidate inflammasome panel includes:
-
-```text
-NLRP3
-NLRC4
-AIM2
-PYCARD
-CASP1
-CASP4
-CASP5
-GSDMD
-IL1B
-```
-
-Two complementary analyses are performed.
-
-## Gene-level analysis
-
-Individual inflammasome genes are compared between disease-status groups.
-
-```text
-gene expression
-      ↓
-AWD vs NED
-      ↓
-gene-level test
-      ↓
-BH correction across panel
-```
-
-This distinction is important because a nominally significant gene does not necessarily remain significant after correction across the entire candidate panel.
-
-## Composite inflammasome score
-
-Expression is standardized across genes and combined into a sample-level inflammasome score.
-
-The adjusted model is conceptually:
-
-```r
-inflammasome_score ~
-    disease_status +
-    race_group +
-    age_at_biopsy +
-    sex +
-    histology_group
-```
-
-This analysis asks whether the overall inflammatory program is associated with disease status after accounting for measured clinical and demographic covariates.
-
-### Interpretation
-
-In the real project, individual inflammasome genes showed relatively modest disease-status effects, while the adjusted composite analysis provided evidence that broader inflammasome activity may be associated with disease status.
-
-This illustrates why pathway-level and single-gene inference should not be conflated.
-
----
-
-# 7. Somatic Genomic Analysis
-
-The DNA workflow was designed around an important distinction:
-
-> **A detected somatic variant is not automatically an analysis-ready cancer driver.**
-
-Raw somatic calls therefore undergo additional reconciliation before biological interpretation.
-
-The conceptual workflow is:
-
-```text
-somatic variant calls
-        │
-        ▼
-variant normalization
-        │
-        ▼
-provisional evidence
-        +
-curated driver evidence
-        +
-canonical hotspot status
-        │
-        ▼
-analysis-ready driver
-        │
-        ▼
-patient-level driver matrix
-```
-
----
-
-# 8. Provisional versus Curated Drivers
-
-Somatic records may originate from different evidence layers.
-
-The project distinguishes among:
-
-```text
-raw variant
-    ↓
-provisional candidate
-    ↓
-curated driver
-    ↓
-canonical hotspot
-    ↓
-analysis-ready driver
-```
-
-A standardized variant key can be constructed from genomic and protein-level information:
-
-```text
-chromosome : position : gene : protein_change
-```
-
-This permits reconciliation across variant sources.
-
-The public synthetic implementation contains fields such as:
-
-```text
-gene
-chrom
-position
-protein_change
-is_canonical_hotspot
-provisional_support
-curated_support
-```
-
-and derives:
-
-```text
-variant_key
-support_class
-analysis_ready_driver
-```
-
-The portfolio implementation uses a conservative demonstration rule:
-
-```text
-analysis-ready driver =
-    curated support
-    OR
-    canonical hotspot
-```
-
-This rule demonstrates the reconciliation architecture and should **not** be interpreted as a clinical pathogenicity or actionability classifier.
-
----
-
-# 9. Canonical MAPK Driver Architecture
-
-Because thyroid cancers are strongly shaped by MAPK-pathway activation, canonical oncogenic events are collapsed into interpretable molecular groups.
-
-The primary classification is:
-
-```text
-BRAF V600E
-     │
-     ├───────────────┐
-     │               │
-     ▼               ▼
-BRAF-driven      RAS-driven
-                 ├─ NRAS
-                 ├─ HRAS
-                 └─ KRAS
-
-           versus
-
-Other / no canonical MAPK hotspot
-```
-
-The reproducible implementation assigns:
-
-```text
-1. BRAF V600E
-2. RAS hotspot
-3. Other / no canonical MAPK hotspot
-```
-
-This reduces sparse variant-level comparisons and provides a biologically interpretable representation of thyroid oncogenic architecture.
-
----
-
-# 10. Driver Associations with Clinical and Demographic Variables
-
-Driver prevalence can first be evaluated using contingency-table methods.
-
-For each gene:
-
-```text
-driver present / absent
-        ×
-clinical or demographic group
-        ↓
-Fisher exact test
-        ↓
-BH-FDR
-```
-
-Candidate findings can then be evaluated using adjusted logistic regression.
-
-For example:
+### Adjusted clinical model
+A separate clinical model evaluates AWD in relation to available demographics and histology:
 
 ```r
 glm(
-    NRAS ~ race_group +
-           age_at_biopsy +
-           sex +
-           histology_group,
-    family = binomial()
+  AWD ~ age_at_biopsy + sex + race_group + study_histology_group,
+  family = binomial()
 )
 ```
 
-This separates an unadjusted prevalence difference from an association that persists after measured covariates are incorporated.
+See [`docs/COVARIATE_MODELING.md`](docs/COVARIATE_MODELING.md).
 
-In the real analysis, the most notable preliminary demographic pattern involved the relative distribution of **BRAF- versus RAS-driven tumors**, particularly NRAS.
+## 2. RNA-seq: QC, modeling, and global structure
 
-These findings remain exploratory and require validation in larger cohorts.
+Salmon-derived counts are validated, aligned to clinical metadata, and filtered before DESeq2.
 
----
+The primary source model is:
 
-# 11. DNA–RNA Integration
-
-The central multi-omic objective is to determine whether DNA-defined tumor states correspond to transcriptional phenotypes.
-
-Only samples with both modalities are eligible for matched integration.
-
-```text
-DNA driver matrix
-        │
-        │ sample ID
-        ▼
-matched DNA/RNA cohort
-        ▲
-        │ sample ID
-        │
-RNA expression matrix
+```r
+design = ~ age_at_biopsy + sex + disease_group
 ```
 
-Potential comparisons include:
+Samples missing required model covariates are excluded explicitly rather than silently retained.
+
+DESeq2 outputs include:
+- all genes;
+- BH-FDR significant genes;
+- strong-effect genes (`FDR < 0.05`, `|log2FC| >= 1`);
+- genes higher in AWD;
+- genes higher in NED;
+- normalized counts;
+- VST expression;
+- PCA coordinates.
+
+### Real aggregate DE result
+
+| Result | N |
+|---|---:|
+| Genes tested | **24,364** |
+| FDR < 0.05 | **354** |
+| Higher in AWD, FDR < 0.05 and \|log2FC\| ≥ 1 | **110** |
+| Higher in NED, FDR < 0.05 and \|log2FC\| ≥ 1 | **41** |
+| Race-adjusted FDR < 0.05 sensitivity result | **230** |
+
+The race-adjusted result is kept conceptually separate from the primary age/sex-adjusted source model.
+
+## 3. Candidate expression biomarkers
+
+The project evaluated effect size together with descriptive discrimination rather than ranking genes on P value alone.
+
+| Gene | log2FC | AUC | 95% CI |
+|---|---:|---:|---:|
+| IL1A | 4.59 | 0.67 | 0.570–0.777 |
+| SLC2A1 | 2.30 | 0.64 | 0.528–0.749 |
+| GJB6 | 3.18 | 0.61 | 0.505–0.721 |
+| GJB2 | 3.37 | 0.60 | 0.495–0.714 |
+| ZPLD1 | 2.55 | 0.59 | 0.483–0.697 |
+
+**ROC analyses are discovery-level and are not presented as clinically validated classifiers.**
+
+## 4. Pathway enrichment and signaling biology
+
+DESeq2 statistics are used for preranked FGSEA across:
+
+- Hallmark
+- GO Biological Process
+- KEGG
+- Reactome
+
+The analysis tracks normalized enrichment score, FDR, and whether a pathway is enriched toward AWD or NED.
+
+### Prespecified tumor/thyroid programs
+
+The project also evaluates coordinated sample-level programs:
+
+| Program | Genes detected | NED median | AWD median | FDR |
+|---|---:|---:|---:|---:|
+| Mitochondrial metabolism | 10 | -0.0009 | 0.148 | 0.590 |
+| Oxidative stress and ferroptosis | 10 | -0.0343 | 0.112 | 0.590 |
+| MAPK signaling | 12 | -0.212 | -0.0415 | 0.749 |
+| PI3K/AKT signaling | 10 | -0.350 | -0.322 | 0.749 |
+| Thyroid differentiation / iodine metabolism | 11 | 0.052 | -0.0481 | 0.846 |
+| EMT / invasion | 10 | 0.0387 | 0.0033 | 0.896 |
+| Inflammation / interferon response | 10 | 0.0052 | -0.130 | 0.915 |
+
+No prespecified program remained FDR-significant in the unadjusted AWD/NED program-level comparison. Mitochondrial and oxidative-stress distributions nevertheless motivated covariate-adjusted follow-up.
+
+See [`docs/PATHWAY_AND_SIGNALING.md`](docs/PATHWAY_AND_SIGNALING.md).
+
+## 5. Inflammasome and immune architecture
+
+The prespecified inflammasome panel contains:
+
+`NLRP3, NLRP1, NLRC4, AIM2, PYCARD, CASP1, CASP4, CASP5, IL18, GSDMD, NFKB1, RELA, TXNIP`.
+
+### Individual genes
+
+| Gene | NED median | AWD median | Difference | P | FDR |
+|---|---:|---:|---:|---:|---:|
+| CASP4 | 7.95 | 8.58 | +0.627 | 0.0154 | 0.200 |
+| GSDMD | 7.72 | 7.86 | +0.132 | 0.121 | 0.514 |
+| NLRP3 | 7.29 | 7.02 | -0.270 | 0.206 | 0.535 |
+| CASP1 | 7.04 | 7.17 | +0.126 | 0.382 | 0.828 |
+
+CASP4 is the strongest individual-gene signal, but it does not remain FDR-significant.
+
+### Composite program and covariates
+
+The composite inflammasome score is constructed from gene-wise standardized VST expression.
+
+Aggregate project results include:
+
+- race association: Kruskal `P=0.0155`, FDR `0.031`;
+- Black vs White pairwise BH `P=0.019`;
+- adjusted Black vs White coefficient `β=-0.439`, `P=0.0285`;
+- adjusted AWD coefficient `β=0.367`, `P=0.0317`.
+
+These results illustrate why **covariate-aware modeling changes the interpretation of pathway-level signals**.
+
+### Thyroiditis
+
+Autoimmune-thyroiditis evidence is defined conservatively using pathology and/or clearly positive thyroid-autoantibody evidence. When immune-deconvolution outputs are available, cell-type estimates can be evaluated by thyroiditis, disease status, race, age group, and sex.
+
+See [`docs/INFLAMMASOME_AND_IMMUNE.md`](docs/INFLAMMASOME_AND_IMMUNE.md).
+
+## 6. Somatic driver architecture
+
+The DNA workflow reconciles provisional and curated calls into an analysis-ready driver layer and collapses them to patient-level alteration matrices.
+
+### Real aggregate driver prevalence
+
+| Gene | Mutated | Prevalence |
+|---|---:|---:|
+| BRAF | 68 | 48.9% |
+| HRAS | 10 | 7.2% |
+| NRAS | 9 | 6.5% |
+| PIK3CA | 5 | 3.6% |
+| PTEN | 5 | 3.6% |
+| KRAS | 4 | 2.9% |
+| RET | 4 | 2.9% |
+| TP53 | 4 | 2.9% |
+
+Rare alterations are analyzed preferentially at the pathway level rather than overinterpreted individually.
+
+## 7. Canonical MAPK molecular groups
+
+The project defines three patient-level states:
+
+| Group | N | % |
+|---|---:|---:|
+| BRAF V600E | **64** | **46.0%** |
+| Other / no canonical MAPK hotspot | **56** | **40.3%** |
+| RAS hotspot | **19** | **13.7%** |
+
+This grouping is used for clinical interpretation and future DNA–RNA pathway integration.
+
+## 8. DNA signaling pathways
+
+The public configuration explicitly records pathway membership.
+
+### MAPK
+`BRAF, NRAS, HRAS, KRAS, NF1, RET`
+
+### PI3K / AKT / mTOR
+`PIK3CA, AKT1, PTEN, MTOR, TSC1, TSC2`
+
+### Cell cycle / tumor suppression
+`TP53, RB1, APC`
+
+### DNA repair
+`ATM, ATR, CHEK2, BRCA1, BRCA2`
+
+### Thyroid-associated
+`DICER1, MEN1`
+
+This makes the biological decision logic reviewable instead of burying it in code.
+
+## 9. Race-stratified molecular architecture
+
+In the current mutation-only analysis, canonical MAPK molecular-group distribution differed between Black and White patients:
+
+**Fisher exact P = 0.000583.**
+
+The observed pattern suggested relatively greater RAS-hotspot and lower BRAF V600E representation among Black/African American patients in this cohort.
+
+This is a **discovery-level association**, not a causal ancestry claim. The project explicitly calls for adjustment/sensitivity analysis incorporating histology, age, sex, sequencing depth, and sample size.
+
+## 10. AWD/NED driver comparisons
+
+Current mutation-only observations indicate that:
+- BRAF prevalence is similar in AWD and NED;
+- NRAS is concentrated more heavily in AWD in the plotted subset;
+- RET appears more frequent in NED in the plotted subset;
+- sparse drivers require exact/pathway-level modeling.
+
+The prognosis question cannot be fully resolved from mutation-only data because CNV and fusion events are not yet fully integrated.
+
+## 11. DNA–RNA integration
+
+The matched multi-omics layer is designed to compare DNA states such as BRAF/RAS/PI3K with RNA phenotypes including:
+
+- MAPK signaling
+- mTORC1 / PI3K activity
+- E2F / G2M / MYC
+- glycolysis
+- oxidative phosphorylation
+- EMT
+- interferon / inflammation
+- oxidative stress
+- thyroid differentiation
+
+See [`docs/MULTIOMICS_INTEGRATION.md`](docs/MULTIOMICS_INTEGRATION.md).
+
+## 12. What is completed versus staged
+
+A major principle of this public repository is not to present planned work as completed.
+
+### Supported by current project materials
+- cohort / metadata harmonization
+- histology refinement and medullary exclusion
+- clinical Table 1 / missingness summaries
+- adjusted AWD demographic model
+- DESeq2 + VST/PCA
+- race-adjusted RNA sensitivity result
+- FGSEA
+- thyroid/stress program scoring
+- inflammasome gene / composite analyses
+- MAF/driver reconciliation
+- primary driver prevalence
+- canonical MAPK molecular groups
+- discovery-level race-stratified MAPK comparison
+
+### Conditional / partially implemented
+- thyroiditis annotation
+- immune deconvolution
+- expanded robust demographic sensitivity modeling
+
+### Staged
+- full CNV integration
+- full fusion/rearrangement integration
+- final mutational-signature layer
+- fully integrated mutation+CNV+fusion outcome models
+- TCGA-THCA validation
+
+See [`docs/COMPLETION_STATUS.md`](docs/COMPLETION_STATUS.md).
+
+## Repository structure
 
 ```text
-BRAF V600E
-      vs
-RAS hotspot
-      vs
-other MAPK state
-```
-
-followed by evaluation of:
-
-* individual genes;
-* thyroid differentiation;
-* inflammatory programs;
-* proliferation;
-* metabolic state;
-* oxidative stress;
-* EMT/invasion.
-
-This approach preserves the biological meaning of each modality rather than simply concatenating DNA and RNA features into a single high-dimensional matrix.
-
----
-
-# 12. Real Project Findings versus Synthetic Demonstration
-
-This distinction is critical.
-
-## Real research project
-
-The underlying translational project includes analyses of:
-
-* clinical phenotype;
-* somatic mutation architecture;
-* RNA-seq;
-* AWD versus NED;
-* demographic associations;
-* thyroid transcriptional programs;
-* inflammasome biology;
-* DNA–RNA integration.
-
-The real analysis identified:
-
-* a broad AWD-associated transcriptional phenotype;
-* persistence of a substantial RNA signal after race adjustment;
-* relatively modest single-gene inflammasome effects but evidence from adjusted composite modeling;
-* strong MAPK-driver structure dominated by BRAF/RAS biology;
-* preliminary demographic differences in BRAF-versus-RAS driver distribution.
-
-The underlying patient-level data are **not public**.
-
-## GitHub reproducibility layer
-
-All data under:
-
-```text
+config/
+  analysis_parameters.yml
+  gene_sets.json
 data/synthetic/
+docs/
+scripts/R/
+results/
+  aggregate_real_results/
+  example_tables/
+scripts/python/
+.github/workflows/
 ```
 
-are completely synthetic.
+## Reproducibility
 
-The synthetic data reproduce the **structure and statistical logic** of the research workflow but do not reproduce real patients.
-
-Therefore:
-
-```text
-synthetic sample IDs ≠ real sample IDs
-synthetic counts ≠ patient expression
-synthetic mutations ≠ patient variants
-synthetic demographics ≠ patient demographics
-synthetic effect sizes ≠ reported clinical estimates
-```
-
-Synthetic results should be interpreted only as demonstrations of computational implementation.
-
----
-
-# 13. Repository Structure
-
-```text
-thyroid-cancer-multiomics/
-│
-├── README.md
-│
-├── config/
-│   └── analysis_parameters.yml
-│
-├── data/
-│   └── synthetic/
-│       ├── clinical_metadata.csv
-│       ├── salmon_gene_counts.tsv
-│       ├── driver_calls.csv
-│       └── modality_manifest.csv
-│
-├── scripts/
-│   ├── R/
-│   │   ├── 00_setup.R
-│   │   ├── 01_build_analysis_metadata.R
-│   │   ├── 02_deseq2_awd_ned.R
-│   │   ├── 03_race_adjusted_deseq2.R
-│   │   ├── 04_thyroid_program_scores.R
-│   │   ├── 05_inflammasome_analysis.R
-│   │   ├── 06_driver_reconciliation.R
-│   │   ├── 07_mapk_groups.R
-│   │   ├── 08_driver_association_models.R
-│   │   ├── 09_dna_rna_integration.R
-│   │   └── 10_make_figures.R
-│   │
-│   └── python/
-│       ├── validate_inputs.py
-│       └── privacy_check.py
-│
-├── docs/
-│   ├── TECHNICAL_METHODS.md
-│   ├── DATA_DICTIONARY.md
-│   └── ANALYSIS_DECISION_LOG.md
-│
-└── .github/
-    └── workflows/
-        └── technical-validation.yml
-```
-
----
-
-# 14. Reproducibility
-
-## Validate synthetic inputs
+The synthetic public layer is designed to exercise the workflow without redistributing restricted data.
 
 ```bash
 python scripts/python/validate_inputs.py
-```
-
-The validator checks:
-
-* unique sample identifiers;
-* correspondence between metadata and expression matrices;
-* modality-manifest consistency;
-* valid driver sample identifiers;
-* non-negative count data.
-
-## Privacy validation
-
-```bash
 python scripts/python/privacy_check.py
+
+Rscript scripts/R/01_build_clinical_cohort.R
+Rscript scripts/R/02_table1_and_missingness.R
+Rscript scripts/R/03_adjusted_awd_clinical_model.R
+Rscript scripts/R/04_prepare_counts.R
+Rscript scripts/R/05_deseq2_primary_awd_ned.R
+Rscript scripts/R/06_vst_pca.R
+Rscript scripts/R/09_thyroid_program_scores.R
+Rscript scripts/R/13_driver_reconciliation.R
+Rscript scripts/R/14_mapk_molecular_groups.R
+Rscript scripts/R/15_driver_prevalence.R
 ```
 
-A lightweight privacy scanner checks public repository files for patterns associated with restricted identifiers and internal filesystem paths.
+## Skills demonstrated
 
-The same checks are executed through GitHub Actions.
+**Clinical bioinformatics:** endpoint harmonization, histology curation, missing-data review, covariate construction, logistic regression.
 
----
+**RNA-seq:** Salmon counts, DESeq2, LFC shrinkage, VST/PCA, adjusted differential expression, effect-size prioritization.
 
-# 15. Example Analysis Execution
+**Pathway biology:** Hallmark, GO, KEGG, Reactome, FGSEA, sample-level pathway scoring, MAPK, PI3K/AKT, DNA repair, oxidative stress, hypoxia, EMT, interferon, thyroid differentiation.
 
-After installing the required R/Bioconductor packages, the workflow can be executed sequentially:
+**Tumor immunology:** thyroiditis phenotype engineering, immune deconvolution scaffolding, inflammasome gene and composite-score analysis.
 
-```bash
-Rscript scripts/R/01_build_analysis_metadata.R
+**Cancer genomics:** MAF processing, curated driver reconciliation, hotspot grouping, mutation prevalence, pathway-level alteration matrices, exact testing.
 
-Rscript scripts/R/02_deseq2_awd_ned.R
+**Multi-omics:** DNA–RNA matched analysis design, molecular-group to transcriptional-program integration, external-cohort harmonization strategy.
 
-Rscript scripts/R/03_race_adjusted_deseq2.R
+**Statistical rigor:** covariate adjustment, sparse-data exact tests, BH-FDR, sensitivity analyses, discovery-versus-validation distinction.
 
-Rscript scripts/R/04_thyroid_program_scores.R
+## Data governance
 
-Rscript scripts/R/05_inflammasome_analysis.R
-
-Rscript scripts/R/06_driver_reconciliation.R
-
-Rscript scripts/R/07_mapk_groups.R
-
-Rscript scripts/R/08_driver_association_models.R
-
-Rscript scripts/R/09_dna_rna_integration.R
-
-Rscript scripts/R/10_make_figures.R
-```
-
-Generated results are written to:
-
-```text
-results/generated/
-```
-
----
-
-# 16. Statistical Principles
-
-Several principles guide the analysis.
-
-### Multiple testing
-
-Genome-wide and panel-level analyses use Benjamini–Hochberg FDR correction where appropriate.
-
-### Effect size versus significance
-
-Biological interpretation considers:
-
-```text
-effect size
-+
-confidence / uncertainty
-+
-multiple-testing correction
-+
-biological coherence
-```
-
-rather than nominal P values alone.
-
-### Exploratory versus confirmatory analyses
-
-Exploratory associations are explicitly separated from prespecified or sensitivity analyses.
-
-### Covariate adjustment
-
-Adjusted models are used when demographic or histologic imbalance may influence the association of interest.
-
-### Patient-level independence
-
-Multiple variants within the same gene are collapsed when the scientific question concerns patient-level driver prevalence.
-
-### Multi-omic matching
-
-DNA–RNA integration is restricted to samples with the required modalities rather than imputing unavailable molecular measurements.
-
----
-
-# 17. Current Limitations
-
-Several components of the broader project remain incomplete or require additional validation.
-
-### Copy-number alterations
-
-CNV-inclusive pathway analyses are not represented as completed findings in this repository.
-
-### Gene fusions
-
-Fusion integration remains an extension of the current somatic mutation framework.
-
-### Autoimmune thyroiditis
-
-Formal autoimmune-thyroiditis analyses require verified clinical or antibody-defined phenotypes before inferential modeling.
-
-### External validation
-
-Comparison with TCGA-THCA requires careful harmonization because institutional/clinical sequencing and TCGA data differ in:
-
-* assay platform;
-* sequencing workflow;
-* clinical ascertainment;
-* molecular processing;
-* cohort composition.
-
-Naive global batch correction is therefore not assumed to provide valid biological harmonization.
-
-### Causal interpretation
-
-All disease-status, demographic, genomic and transcriptional associations are observational.
-
-No association in this repository should be interpreted as demonstrating causality.
-
----
-
-# 18. Planned Extensions
-
-Future analytical development includes:
-
-```text
-CNV integration
-      +
-fusion analysis
-      +
-expanded DNA–RNA modeling
-      +
-thyroiditis / autoimmune phenotype
-      +
-TCGA-THCA external validation
-      +
-multivariable clinical modeling
-```
-
-Additional analyses may evaluate whether genomic and transcriptional states improve stratification beyond conventional clinicopathologic variables.
-
----
-
-# Skills Demonstrated
-
-This project demonstrates practical experience with:
-
-**Cancer genomics**
-
-* somatic variant interpretation
-* driver reconciliation
-* hotspot classification
-* patient-level mutation matrices
-* MAPK pathway architecture
-
-**Transcriptomics**
-
-* Salmon
-* DESeq2
-* negative-binomial modeling
-* VST
-* PCA
-* differential expression
-* transcriptional program analysis
-
-**Statistics**
-
-* Fisher exact testing
-* Wilcoxon testing
-* generalized linear models
-* logistic regression
-* multivariable adjustment
-* Benjamini–Hochberg FDR
-* sensitivity analysis
-
-**Multi-omics**
-
-* DNA/RNA sample harmonization
-* alteration-specific expression analysis
-* pathway-level integration
-
-**Programming and reproducibility**
-
-* R
-* Python
-* Bash
-* Git/GitHub
-* configuration-driven analysis
-* synthetic-data generation
-* automated validation
-* GitHub Actions
-
-**Translational bioinformatics**
-
-* clinical phenotype harmonization
-* precision-oncology interpretation
-* separation of exploratory and confirmatory inference
-* biological interpretation of statistical results
-* privacy-aware dissemination of restricted research
-
----
-
-# Data Governance
-
-This repository contains **no real patient-level data**.
-
-The public implementation intentionally excludes:
-
-* PHI;
-* patient identifiers;
-* institutional sample identifiers;
-* proprietary clinical records;
-* raw sequencing data;
-* real MAF/VCF files;
-* restricted molecular matrices;
-* internal filesystem paths;
-* credentials;
-* collaborator-owned unpublished data.
-
-The purpose of the repository is to demonstrate the **computational methodology, statistical reasoning, reproducibility architecture, and biological interpretation** of the project while maintaining appropriate data-governance boundaries.
-
----
-
-## Author
-
-**Patharapa “Candy” Promprasert, MS**
-Bioinformatics Analyst
-
-Research interests include cancer genomics, multi-omics integration, computational oncology, transcriptomics, epigenomics, single-cell analysis, and translational bioinformatics.
+No real patient-level identifiers, sequencing matrices, institutional paths, protected clinical records, or restricted CARIS data are distributed. Real results are limited to aggregate non-patient-level summaries; synthetic data are used for public reproducibility.

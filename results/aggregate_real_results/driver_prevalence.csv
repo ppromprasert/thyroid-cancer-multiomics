@@ -1,0 +1,11 @@
+gene,n_mutated,prevalence_percent
+BRAF,68,48.9
+HRAS,10,7.2
+NRAS,9,6.5
+PIK3CA,5,3.6
+PTEN,5,3.6
+KRAS,4,2.9
+RET,4,2.9
+TP53,4,2.9
+APC,3,2.2
+RB1,3,2.2

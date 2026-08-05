@@ -1,0 +1,6 @@
+metric,n
+Genes tested,24364
+FDR < 0.05,354
+"Higher in AWD, FDR<0.05 & |log2FC|>=1",110
+"Higher in NED, FDR<0.05 & |log2FC|>=1",41
+Race-adjusted FDR < 0.05,230

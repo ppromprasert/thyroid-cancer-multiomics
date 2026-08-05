@@ -1,0 +1,131 @@
+rna_sample_id,disease_group,race_group,age_at_biopsy,sex,histology_refined,age_group,younger_than_55,study_histology_group,autoimmune_thyroiditis_group
+SYN-RNA-001,NED,White,45.2,Male,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-002,NED,Asian,69.0,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-003,NED,Asian,63.0,Female,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-004,NED,Unknown,50.3,Female,Follicular,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-005,NED,Black/African American,69.8,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-006,NED,Asian,55.0,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-007,NED,White,45.1,Female,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-008,NED,Unknown,55.5,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-009,NED,White,58.6,Female,Unclassified,55-64,55+,All other non-medullary,Evidence present
+SYN-RNA-010,NED,Black/African American,65.0,Male,Follicular,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-011,NED,Unknown,60.9,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-012,NED,Black/African American,69.4,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-013,NED,Black/African American,69.0,Female,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-014,NED,Unknown,39.9,Female,Follicular,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-015,NED,Asian,68.9,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-016,NED,White,67.7,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-017,NED,White,40.1,Female,Unclassified,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-018,NED,Unknown,73.3,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-019,NED,Asian,50.2,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-020,NED,Black/African American,40.5,Female,Follicular,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-021,NED,White,73.8,Female,Follicular,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-022,NED,Unknown,65.6,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-023,NED,Unknown,47.6,Female,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-024,NED,Unknown,24.0,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-025,NED,White,30.5,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-026,NED,Asian,54.9,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-027,NED,Unknown,61.1,Male,Unclassified,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-028,NED,Black/African American,68.3,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-029,NED,Black/African American,66.1,Female,Hürthle/oncocytic,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-030,NED,Black/African American,85.6,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-031,NED,Unknown,59.5,Female,Unclassified,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-032,NED,Unknown,78.7,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-033,NED,Black/African American,52.2,Male,Poorly differentiated,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-034,NED,Black/African American,36.1,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-035,NED,Black/African American,71.9,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-036,NED,Unknown,48.3,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-037,NED,White,59.2,Male,Hürthle/oncocytic,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-038,NED,White,62.8,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-039,NED,White,73.1,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-040,NED,White,58.0,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-041,NED,White,59.1,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-042,NED,Asian,53.9,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-043,NED,White,67.3,Male,Unclassified,65+,55+,All other non-medullary,Evidence present
+SYN-RNA-044,NED,Unknown,64.2,Male,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-045,NED,Asian,37.0,Male,Unclassified,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-046,NED,Black/African American,58.5,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-047,NED,White,67.4,Female,Unclassified,65+,55+,All other non-medullary,Evidence present
+SYN-RNA-048,NED,White,51.6,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-049,NED,White,36.2,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-050,NED,Black/African American,67.5,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-051,NED,White,73.5,Male,Follicular,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-052,NED,White,38.9,Male,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-053,NED,Unknown,49.5,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-054,NED,Black/African American,38.7,Male,Unclassified,<45,<55,All other non-medullary,Evidence present
+SYN-RNA-055,NED,Unknown,49.4,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-056,NED,Unknown,81.8,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-057,NED,Black/African American,28.6,Female,Hürthle/oncocytic,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-058,NED,Unknown,58.8,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-059,NED,Black/African American,52.8,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-060,NED,White,72.0,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-061,NED,White,47.2,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-062,NED,White,55.7,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-063,NED,White,64.5,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-064,NED,White,77.7,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-065,NED,White,56.4,Female,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-066,NED,Black/African American,53.9,Male,Hürthle/oncocytic,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-067,NED,White,67.3,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-068,NED,Black/African American,67.2,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-069,NED,White,30.1,Female,Hürthle/oncocytic,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-070,NED,Black/African American,46.4,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-071,NED,Black/African American,42.5,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-072,NED,White,38.5,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-073,NED,White,53.9,Female,Follicular,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-074,NED,White,41.3,Female,Hürthle/oncocytic,<45,<55,All other non-medullary,Evidence present
+SYN-RNA-075,NED,White,63.3,Female,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-076,NED,White,69.7,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-077,NED,White,49.1,Female,Hürthle/oncocytic,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-078,NED,White,78.1,Female,Unclassified,65+,55+,All other non-medullary,Evidence present
+SYN-RNA-079,NED,White,63.5,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-080,NED,Black/African American,41.5,Male,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-081,NED,White,69.3,Male,Poorly differentiated,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-082,NED,White,58.9,Male,Hürthle/oncocytic,55-64,55+,All other non-medullary,Evidence present
+SYN-RNA-083,NED,White,61.4,Female,Unclassified,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-084,NED,Unknown,68.9,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-085,NED,Black/African American,57.5,Female,Poorly differentiated,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-086,NED,Asian,67.8,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-087,NED,White,55.3,Male,Unclassified,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-088,NED,White,60.8,Female,Unclassified,55-64,55+,All other non-medullary,Evidence present
+SYN-RNA-089,NED,Black/African American,51.9,Female,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-090,NED,White,37.5,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-091,NED,White,41.7,Female,Unclassified,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-092,AWD,White,63.8,Female,Poorly differentiated,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-093,AWD,White,41.5,Male,Unclassified,<45,<55,All other non-medullary,Evidence present
+SYN-RNA-094,AWD,White,46.7,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-095,AWD,White,65.5,Female,Hürthle/oncocytic,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-096,AWD,Unknown,63.6,Male,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-097,AWD,Unknown,72.8,Male,Hürthle/oncocytic,65+,55+,All other non-medullary,Evidence present
+SYN-RNA-098,AWD,Unknown,66.2,Male,Follicular,65+,55+,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-099,AWD,Unknown,41.7,Male,Papillary,<45,<55,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-100,AWD,White,58.7,Female,Follicular,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-101,AWD,White,39.1,Female,Unclassified,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-102,AWD,White,86.0,Male,Follicular,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-103,AWD,Asian,36.1,Male,Unclassified,<45,<55,All other non-medullary,No documented evidence
+SYN-RNA-104,AWD,White,69.5,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-105,AWD,Asian,69.7,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-106,AWD,White,61.3,Female,Unclassified,55-64,55+,All other non-medullary,No documented evidence
+SYN-RNA-107,AWD,White,61.3,Male,Unclassified,55-64,55+,All other non-medullary,Evidence present
+SYN-RNA-108,AWD,Unknown,65.0,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-109,AWD,Unknown,55.2,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-110,AWD,White,25.6,Male,Follicular,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-111,AWD,Black/African American,61.1,Female,Poorly differentiated,55-64,55+,All other non-medullary,Evidence present
+SYN-RNA-112,AWD,White,57.2,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-113,AWD,Black/African American,86.0,Female,Follicular,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-114,AWD,Asian,72.1,Female,Poorly differentiated,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-115,AWD,Black/African American,69.7,Male,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-116,AWD,Unknown,73.3,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-117,AWD,Unknown,85.3,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-118,AWD,White,41.0,Male,Papillary,<45,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-119,AWD,White,79.1,Male,Hürthle/oncocytic,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-120,AWD,White,68.6,Male,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-121,AWD,White,78.6,Female,Unclassified,65+,55+,All other non-medullary,No documented evidence
+SYN-RNA-122,AWD,White,52.9,Female,Unclassified,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-123,AWD,Black/African American,45.8,Female,Papillary,45-54,<55,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-124,AWD,Asian,47.8,Female,Hürthle/oncocytic,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-125,AWD,Asian,51.3,Male,Papillary,45-54,<55,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-126,AWD,Black/African American,34.5,Female,Papillary,<45,<55,Papillary/Follicular/FVPTC,Evidence present
+SYN-RNA-127,AWD,Unknown,62.4,Female,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-128,AWD,White,77.0,Female,Papillary,65+,55+,Papillary/Follicular/FVPTC,No documented evidence
+SYN-RNA-129,AWD,White,51.7,Female,Hürthle/oncocytic,45-54,<55,All other non-medullary,No documented evidence
+SYN-RNA-130,AWD,White,58.3,Male,Papillary,55-64,55+,Papillary/Follicular/FVPTC,No documented evidence

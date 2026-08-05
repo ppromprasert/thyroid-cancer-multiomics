@@ -1,0 +1,5 @@
+comparison,model_or_test,real_result
+Inflammasome score by race,Kruskal,p=0.0155; FDR=0.031
+Black vs White pairwise,BH-adjusted pairwise,p=0.019
+Adjusted Black vs White,multivariable beta,beta=-0.439; p=0.0285
+Adjusted AWD status,multivariable beta,beta=0.367; p=0.0317

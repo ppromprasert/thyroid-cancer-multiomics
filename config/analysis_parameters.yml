@@ -1,30 +1,36 @@
 project: thyroid-cancer-multiomics
-synthetic_portfolio: true
-
-cohort:
-  primary_disease_comparison: [AWD, NED]
-  exclude_medullary: true
-  histology_adjustment: true
-
+public_release: expanded_portfolio
+disease_status:
+  reference: NED
+  comparison: AWD
 rna:
-  minimum_total_count: 10
-  primary_design: "~ disease_status"
-  race_adjusted_design: "~ race_group + disease_status"
-  multiple_testing: BH
-  fdr_threshold: 0.05
-  vst_for_pca: true
-
-inflammasome:
-  genes: [NLRP3, NLRC4, AIM2, PYCARD, CASP1, CASP4, CASP5, GSDMD, IL1B]
-  composite_scale: zscore
-  adjusted_model: "score ~ disease_status + race_group + age_at_biopsy + sex + histology_group"
-
+  real_analysis_n: 130
+  real_NED: 91
+  real_AWD: 39
+  genes_tested: 24364
+  primary_deseq2_design: "~ age_at_biopsy + sex + disease_group"
+  alpha: 0.05
+  strong_effect_abs_log2fc: 1
+  low_count_filter:
+    min_total_count: 10
+    min_samples_expressed: 3
+clinical_covariates:
+  age_continuous: true
+  age_categories: ["<45","45-54","55-64","65+"]
+  younger_than_55: true
+  sex: true
+  race_group: true
+  histology_group: true
+  thyroiditis_evidence: conditional
 dna:
-  conservative_driver_rule: "curated_support OR canonical_hotspot"
-  mapk_groups: [BRAF_V600E, RAS_hotspot, Other_or_no_canonical_MAPK]
-  ras_genes: [NRAS, HRAS, KRAS]
-  multiple_testing: BH
-
-integration:
-  match_key: sample_id
-  minimum_matched_modalities: 2
+  real_maf_samples: 139
+  low_depth_flagged: 20
+  driver_definition: reconciled_curated_analysis_ready
+  molecular_groups: ["BRAF V600E","RAS hotspot","Other / no canonical MAPK hotspot"]
+multiple_testing: BH
+sparse_models:
+  exact_tests: Fisher
+  firth_or_penalized_models: recommended_when_sparse
+status_labels:
+  completed: "Supported by current analysis materials"
+  staged: "Scaffolded/planned; not presented as completed"

@@ -1,0 +1,86 @@
+{
+  "DNA_PATHWAYS": {
+    "MAPK": [
+      "BRAF",
+      "NRAS",
+      "HRAS",
+      "KRAS",
+      "NF1",
+      "RET"
+    ],
+    "PI3K_AKT_MTOR": [
+      "PIK3CA",
+      "AKT1",
+      "PTEN",
+      "MTOR",
+      "TSC1",
+      "TSC2"
+    ],
+    "CELL_CYCLE_TUMOR_SUPPRESSION": [
+      "TP53",
+      "RB1",
+      "APC"
+    ],
+    "DNA_REPAIR": [
+      "ATM",
+      "ATR",
+      "CHEK2",
+      "BRCA1",
+      "BRCA2"
+    ],
+    "THYROID_ASSOCIATED": [
+      "DICER1",
+      "MEN1"
+    ]
+  },
+  "INFLAMMASOME": [
+    "NLRP3",
+    "NLRP1",
+    "NLRC4",
+    "AIM2",
+    "PYCARD",
+    "CASP1",
+    "CASP4",
+    "CASP5",
+    "IL18",
+    "GSDMD",
+    "NFKB1",
+    "RELA",
+    "TXNIP"
+  ],
+  "STRESS_PROGRAMS": {
+    "OXIDATIVE_STRESS": [
+      "NFE2L2",
+      "KEAP1",
+      "HMOX1",
+      "NQO1",
+      "GCLC",
+      "GCLM",
+      "SOD1",
+      "SOD2",
+      "CAT",
+      "GPX1",
+      "TXN",
+      "TXNRD1"
+    ],
+    "HYPOXIA": [
+      "HIF1A",
+      "VEGFA",
+      "CA9",
+      "LDHA",
+      "SLC2A1",
+      "BNIP3",
+      "EGLN1"
+    ],
+    "DNA_REPAIR": [
+      "ATM",
+      "ATR",
+      "BRCA1",
+      "BRCA2",
+      "RAD51",
+      "CHEK1",
+      "CHEK2",
+      "PARP1"
+    ]
+  }
+}

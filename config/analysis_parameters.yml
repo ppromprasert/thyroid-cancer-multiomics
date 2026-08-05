@@ -1,0 +1,30 @@
+project: thyroid-cancer-multiomics
+synthetic_portfolio: true
+
+cohort:
+  primary_disease_comparison: [AWD, NED]
+  exclude_medullary: true
+  histology_adjustment: true
+
+rna:
+  minimum_total_count: 10
+  primary_design: "~ disease_status"
+  race_adjusted_design: "~ race_group + disease_status"
+  multiple_testing: BH
+  fdr_threshold: 0.05
+  vst_for_pca: true
+
+inflammasome:
+  genes: [NLRP3, NLRC4, AIM2, PYCARD, CASP1, CASP4, CASP5, GSDMD, IL1B]
+  composite_scale: zscore
+  adjusted_model: "score ~ disease_status + race_group + age_at_biopsy + sex + histology_group"
+
+dna:
+  conservative_driver_rule: "curated_support OR canonical_hotspot"
+  mapk_groups: [BRAF_V600E, RAS_hotspot, Other_or_no_canonical_MAPK]
+  ras_genes: [NRAS, HRAS, KRAS]
+  multiple_testing: BH
+
+integration:
+  match_key: sample_id
+  minimum_matched_modalities: 2

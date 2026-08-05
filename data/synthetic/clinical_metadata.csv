@@ -1,0 +1,151 @@
+sample_id,disease_status,race_group,sex,age_at_biopsy,histology_group
+SYNTHY-001,AWD,White,Female,55,Papillary
+SYNTHY-002,NED,White,Female,36,Follicular/FVPTC
+SYNTHY-003,NED,White,Male,61,Follicular/FVPTC
+SYNTHY-004,NED,White,Female,76,Papillary
+SYNTHY-005,AWD,Black,Female,62,Papillary
+SYNTHY-006,NED,Black,Male,77,Poorly differentiated
+SYNTHY-007,AWD,Other,Female,66,Papillary
+SYNTHY-008,NED,White,Male,51,Papillary
+SYNTHY-009,AWD,White,Female,55,Papillary
+SYNTHY-010,AWD,Unknown,Female,73,Papillary
+SYNTHY-011,NED,White,Female,61,Anaplastic/other
+SYNTHY-012,AWD,Other,Male,50,Papillary
+SYNTHY-013,AWD,Other,Female,43,Papillary
+SYNTHY-014,NED,Black,Female,56,Papillary
+SYNTHY-015,NED,White,Male,61,Follicular/FVPTC
+SYNTHY-016,AWD,White,Female,40,Follicular/FVPTC
+SYNTHY-017,AWD,White,Female,60,Follicular/FVPTC
+SYNTHY-018,NED,White,Female,38,Papillary
+SYNTHY-019,NED,White,Female,43,Papillary
+SYNTHY-020,AWD,White,Female,53,Papillary
+SYNTHY-021,AWD,White,Female,53,Papillary
+SYNTHY-022,NED,White,Female,39,Papillary
+SYNTHY-023,NED,Unknown,Male,85,Papillary
+SYNTHY-024,NED,White,Female,88,Papillary
+SYNTHY-025,AWD,White,Female,51,Follicular/FVPTC
+SYNTHY-026,NED,White,Male,75,Papillary
+SYNTHY-027,NED,White,Female,61,Papillary
+SYNTHY-028,AWD,White,Male,49,Papillary
+SYNTHY-029,AWD,Black,Female,65,Follicular/FVPTC
+SYNTHY-030,AWD,White,Male,77,Papillary
+SYNTHY-031,NED,Other,Female,36,Papillary
+SYNTHY-032,NED,White,Male,50,Papillary
+SYNTHY-033,NED,Unknown,Female,69,Papillary
+SYNTHY-034,AWD,Other,Male,44,Papillary
+SYNTHY-035,AWD,Black,Female,48,Papillary
+SYNTHY-036,NED,White,Male,60,Papillary
+SYNTHY-037,AWD,White,Male,35,Papillary
+SYNTHY-038,AWD,Other,Female,65,Papillary
+SYNTHY-039,AWD,White,Female,63,Papillary
+SYNTHY-040,AWD,White,Male,35,Papillary
+SYNTHY-041,AWD,White,Female,58,Poorly differentiated
+SYNTHY-042,NED,White,Female,84,Papillary
+SYNTHY-043,AWD,Black,Male,54,Papillary
+SYNTHY-044,NED,White,Female,72,Poorly differentiated
+SYNTHY-045,NED,White,Female,53,Papillary
+SYNTHY-046,NED,Other,Male,48,Papillary
+SYNTHY-047,AWD,White,Male,56,Papillary
+SYNTHY-048,AWD,Other,Female,41,Papillary
+SYNTHY-049,AWD,White,Female,50,Papillary
+SYNTHY-050,NED,White,Male,39,Papillary
+SYNTHY-051,AWD,White,Female,59,Papillary
+SYNTHY-052,AWD,White,Female,85,Papillary
+SYNTHY-053,NED,White,Female,44,Follicular/FVPTC
+SYNTHY-054,AWD,Black,Female,75,Papillary
+SYNTHY-055,NED,White,Female,73,Papillary
+SYNTHY-056,NED,Black,Male,75,Poorly differentiated
+SYNTHY-057,AWD,White,Male,63,Follicular/FVPTC
+SYNTHY-058,NED,White,Male,69,Poorly differentiated
+SYNTHY-059,AWD,White,Female,77,Follicular/FVPTC
+SYNTHY-060,AWD,Unknown,Male,42,Papillary
+SYNTHY-061,AWD,Unknown,Male,88,Papillary
+SYNTHY-062,AWD,White,Male,67,Papillary
+SYNTHY-063,AWD,White,Female,65,Papillary
+SYNTHY-064,AWD,White,Male,88,Anaplastic/other
+SYNTHY-065,AWD,Black,Male,63,Follicular/FVPTC
+SYNTHY-066,AWD,White,Male,33,Papillary
+SYNTHY-067,AWD,White,Female,67,Papillary
+SYNTHY-068,NED,White,Female,60,Papillary
+SYNTHY-069,AWD,Black,Male,79,Papillary
+SYNTHY-070,NED,White,Female,59,Papillary
+SYNTHY-071,AWD,White,Female,79,Follicular/FVPTC
+SYNTHY-072,AWD,White,Female,56,Anaplastic/other
+SYNTHY-073,AWD,Other,Male,52,Papillary
+SYNTHY-074,AWD,White,Female,46,Papillary
+SYNTHY-075,AWD,Black,Female,70,Papillary
+SYNTHY-076,AWD,White,Male,60,Poorly differentiated
+SYNTHY-077,AWD,White,Male,70,Papillary
+SYNTHY-078,AWD,White,Male,40,Papillary
+SYNTHY-079,AWD,White,Male,46,Papillary
+SYNTHY-080,NED,White,Female,72,Papillary
+SYNTHY-081,AWD,White,Male,84,Papillary
+SYNTHY-082,AWD,White,Female,47,Papillary
+SYNTHY-083,AWD,Other,Male,65,Papillary
+SYNTHY-084,NED,White,Male,56,Anaplastic/other
+SYNTHY-085,AWD,White,Female,58,Papillary
+SYNTHY-086,NED,White,Male,47,Papillary
+SYNTHY-087,AWD,Unknown,Male,55,Papillary
+SYNTHY-088,AWD,White,Male,59,Papillary
+SYNTHY-089,NED,White,Male,82,Papillary
+SYNTHY-090,AWD,White,Male,64,Follicular/FVPTC
+SYNTHY-091,AWD,White,Female,55,Papillary
+SYNTHY-092,AWD,White,Female,49,Papillary
+SYNTHY-093,AWD,Black,Female,60,Poorly differentiated
+SYNTHY-094,AWD,White,Female,61,Follicular/FVPTC
+SYNTHY-095,AWD,Unknown,Male,81,Papillary
+SYNTHY-096,NED,White,Female,50,Papillary
+SYNTHY-097,NED,Other,Female,82,Papillary
+SYNTHY-098,NED,White,Female,69,Papillary
+SYNTHY-099,NED,Unknown,Female,60,Poorly differentiated
+SYNTHY-100,AWD,Unknown,Female,63,Papillary
+SYNTHY-101,AWD,Black,Female,63,Follicular/FVPTC
+SYNTHY-102,AWD,White,Female,59,Papillary
+SYNTHY-103,NED,White,Male,50,Papillary
+SYNTHY-104,AWD,Black,Female,43,Poorly differentiated
+SYNTHY-105,NED,White,Female,61,Papillary
+SYNTHY-106,AWD,White,Female,59,Papillary
+SYNTHY-107,AWD,White,Male,57,Anaplastic/other
+SYNTHY-108,NED,White,Male,73,Papillary
+SYNTHY-109,NED,Black,Male,61,Papillary
+SYNTHY-110,AWD,Other,Female,60,Papillary
+SYNTHY-111,NED,Unknown,Male,59,Poorly differentiated
+SYNTHY-112,AWD,White,Female,79,Papillary
+SYNTHY-113,NED,Unknown,Female,65,Poorly differentiated
+SYNTHY-114,NED,White,Male,52,Poorly differentiated
+SYNTHY-115,AWD,White,Female,53,Papillary
+SYNTHY-116,NED,White,Female,54,Follicular/FVPTC
+SYNTHY-117,NED,Other,Female,50,Poorly differentiated
+SYNTHY-118,AWD,White,Female,40,Papillary
+SYNTHY-119,AWD,Black,Female,47,Papillary
+SYNTHY-120,AWD,Black,Male,60,Poorly differentiated
+SYNTHY-121,AWD,Black,Male,70,Anaplastic/other
+SYNTHY-122,AWD,Black,Female,53,Follicular/FVPTC
+SYNTHY-123,AWD,White,Male,71,Anaplastic/other
+SYNTHY-124,NED,Black,Male,52,Papillary
+SYNTHY-125,NED,White,Male,37,Papillary
+SYNTHY-126,AWD,Other,Female,70,Papillary
+SYNTHY-127,NED,Unknown,Male,59,Papillary
+SYNTHY-128,AWD,Unknown,Female,72,Papillary
+SYNTHY-129,AWD,White,Female,76,Papillary
+SYNTHY-130,AWD,White,Female,33,Follicular/FVPTC
+SYNTHY-131,NED,White,Male,38,Papillary
+SYNTHY-132,NED,Unknown,Female,61,Anaplastic/other
+SYNTHY-133,AWD,White,Female,60,Papillary
+SYNTHY-134,AWD,White,Female,51,Papillary
+SYNTHY-135,AWD,White,Female,74,Papillary
+SYNTHY-136,NED,White,Male,58,Papillary
+SYNTHY-137,AWD,Black,Male,63,Follicular/FVPTC
+SYNTHY-138,AWD,Black,Male,66,Papillary
+SYNTHY-139,AWD,Black,Male,61,Papillary
+SYNTHY-140,NED,White,Female,62,Follicular/FVPTC
+SYNTHY-141,NED,White,Male,51,Papillary
+SYNTHY-142,AWD,Unknown,Female,52,Follicular/FVPTC
+SYNTHY-143,AWD,Black,Female,59,Papillary
+SYNTHY-144,AWD,Other,Female,58,Poorly differentiated
+SYNTHY-145,AWD,White,Female,43,Papillary
+SYNTHY-146,AWD,Unknown,Female,74,Papillary
+SYNTHY-147,AWD,White,Female,50,Papillary
+SYNTHY-148,NED,White,Male,47,Follicular/FVPTC
+SYNTHY-149,NED,White,Male,82,Papillary
+SYNTHY-150,AWD,White,Female,63,Poorly differentiated

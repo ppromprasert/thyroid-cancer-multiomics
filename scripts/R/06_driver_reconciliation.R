@@ -1,23 +1,34 @@
+# Reconcile privacy-safe provisional / curated driver calls into a patient-level
+# analysis-ready driver table.
+
 source("scripts/R/00_setup.R")
-calls <- read_csv(file.path(DATA,"driver_calls.csv"),show_col_types=FALSE)
 
-# Standardized variant key analogous to reconciliation of provisional and curated call sources.
-calls2 <- calls |>
-  mutate(
-    variant_key = paste(chrom, position, gene, protein_change, sep=":"),
-    analysis_ready_driver = curated_support | is_canonical_hotspot,
-    support_class = case_when(
-      curated_support & provisional_support ~ "Provisional + curated",
-      curated_support ~ "Curated only",
-      provisional_support ~ "Provisional only",
-      TRUE ~ "Unsupported"
-    )
-  )
+driver_path <- file.path(SYNTH_DIR, "driver_calls.csv")
+ready_path <- file.path(SYNTH_DIR, "analysis_ready_drivers.csv")
 
-write_csv(calls2,file.path(OUT,"reconciled_driver_calls.csv"))
+drivers <- read_csv(driver_path, show_col_types = FALSE)
 
-patient_driver <- calls2 |>
-  filter(analysis_ready_driver) |>
-  distinct(sample_id,gene,.keep_all=TRUE)
+# If a curated analysis-ready file is provided, use it as the conservative
+# public demonstration layer. The internal research workflow may additionally
+# reconcile provisional and curated variant keys.
+if (file.exists(ready_path)) {
+  ready <- read_csv(ready_path, show_col_types = FALSE)
+} else {
+  ready <- drivers
+}
 
-write_csv(patient_driver,file.path(OUT,"analysis_ready_patient_drivers.csv"))
+needed <- c("sample_id", "gene")
+missing <- setdiff(needed, names(ready))
+if (length(missing) > 0) stop("Driver table missing: ", paste(missing, collapse = ", "))
+
+patient_gene <- ready |>
+  distinct(sample_id, gene) |>
+  mutate(mutated = 1L)
+
+prevalence <- patient_gene |>
+  count(gene, name = "n_mutated") |>
+  mutate(prevalence_percent = 100 * n_mutated / n_distinct(patient_gene$sample_id)) |>
+  arrange(desc(n_mutated))
+
+write_result(patient_gene, "patient_gene_driver_matrix_long.csv")
+write_result(prevalence, "driver_prevalence_from_synthetic.csv")

@@ -1,380 +1,262 @@
-# Thyroid Cancer Multi-Omics: Clinical Covariates, Transcriptomic Programs, Somatic Drivers, and Precision-Oncology Integration
+# Thyroid Cancer Multi-Omics
 
-**Expanded technical portfolio case study of non-medullary thyroid cancer integrating clinical phenotype engineering, covariate-adjusted RNA-seq, pathway/signaling analysis, inflammatory programs, somatic driver architecture, demographic associations, and staged DNA–RNA integration.**
+Reproducible computational analysis of CARIS thyroid cancer specimens integrating somatic DNA drivers, RNA-seq disease-status modeling, inflammasome biology, demographic associations, and staged DNA-RNA integration.
 
-## Why this repository exists
+## Scientific questions
 
-This project is not a single differential-expression analysis. It was designed around four linked precision-oncology questions:
+This project asks whether molecular features of thyroid cancer differ by clinical disease status and demographic factors, with emphasis on:
 
-1. **Sociodemographic genomic disparities** — do somatic drivers, molecular groups, pathway alterations, and mutation burden differ by race, age, sex, or disease status?
-2. **Immune and inflammasome architecture** — do inflammatory/immune programs differ by AWD/NED, autoimmune thyroiditis, or demographics?
-3. **Prognostic pathway stratification** — are MAPK, PI3K/AKT/mTOR, stress-response, and other tumor programs associated with AWD versus NED?
-4. **Multi-omics integration / validation** — do DNA driver states map to RNA phenotypes, and can major findings be compared with TCGA-THCA after appropriate harmonization?
+- somatic driver architecture and canonical MAPK groups;
+- AWD (alive with disease) versus NED (no evidence of disease) RNA expression;
+- inflammasome and thyroid-relevant transcriptional programs;
+- race-associated differences in driver composition;
+- TERT promoter alterations;
+- future integration of CNVs, fusions, autoimmune-thyroiditis annotations, and TCGA-THCA validation.
 
-## Real project scale
-
-| Layer | Aggregate real project value |
-|---|---:|
-| Final non-medullary RNA AWD/NED cohort | **130** |
-| NED | **91** |
-| AWD | **39** |
-| RNA samples with reported race | **107** |
-| Genes tested | **24,364** |
-| DNA MAF samples | **139** |
-| DNA samples with clinical metadata | **121** |
-| DNA AWD/NED subset | **101** |
-| Low-depth DNA samples flagged | **20** |
-
-## End-to-end architecture
+## Analysis architecture
 
 ```text
-Clinical metadata
-AWD/NED + race + age + sex + histology + thyroiditis evidence
-                           |
-             cohort / endpoint harmonization
-                           |
-             +-------------+-------------+
-             |                           |
-          RNA-seq                        DNA
-     Salmon gene counts            Funcotator MAFs
-             |                           |
-    count QC / filtering          variant QC / reconciliation
-             |                           |
-      DESeq2 adjusted model        curated driver layer
- age + sex + disease status             |
-             |                   patient alteration matrix
-        VST / PCA                       |
-             |                    MAPK / PI3K / repair
-      gene-level effects                |
-             |                   clinical exact models
-  Hallmark / GO / KEGG / Reactome       |
-             |                           |
- thyroid + stress + immune programs     |
-             +-------------+-------------+
-                           |
-                   matched DNA–RNA
-                     integration
+Clinical metadata harmonization
+        |
+        +-----------------------------+
+        |                             |
+      RNA-seq                       Somatic DNA
+        |                             |
+Salmon counts                     QC + MAF processing
+        |                             |
+filtering / DESeq2                driver reconciliation
+        |                             |
+VST / PCA                        patient-level driver matrix
+        |                             |
+AWD vs NED DE                    BRAF / RAS / TERT / MAPK groups
+        |                             |
+race-adjusted sensitivity        demographic + outcome testing
+        |                             |
+thyroid programs                 mutation-only pathway summaries
+        |                             |
+inflammasome models              TERT hotspot characterization
+        |                             |
+        +-------------+---------------+
+                      |
+             staged DNA-RNA integration
+                      |
+          CNV / fusion / thyroiditis /
+             TCGA-THCA validation
 ```
 
-## 1. Clinical phenotype engineering and covariates
+## Current cohort
 
-The RNA analysis does not treat the clinical table as passive metadata.
+### RNA layer
 
-### Disease endpoint
-`NED` is the reference and `AWD` is the disease group of interest. Endpoint mapping is kept auditable because biochemical/structural incomplete response, recurrence, persistence, or similar labels can materially change the phenotype.
+- 130 final non-medullary AWD/NED samples
+- 91 NED
+- 39 AWD
+- 24,364 genes tested
+- 107 samples with reported race for race-adjusted sensitivity analysis
 
-### Histology
-Histology is refined using structured fields and pathology text. Medullary thyroid cancer is excluded. A study-level covariate collapses histology to:
+### DNA layer
 
-- Papillary / Follicular / FVPTC
-- All other non-medullary
+- 139 somatic MAF samples profiled
+- 121 with clinical metadata
+- 101 in the AWD/NED clinical subset
+- 68 AWD
+- 33 NED
 
-### Demographics
-The analysis retains:
-- age as a continuous covariate;
-- age groups `<45`, `45–54`, `55–64`, `65+`;
-- a `<55` versus `55+` indicator;
-- sex;
-- harmonized race group.
+The DNA landscape is currently strongest for mutation-based analyses. Final confirmatory disparity/outcome analyses should use a consistently harmonized non-medullary cohort and prespecified histology grouping.
 
-### Adjusted clinical model
-A separate clinical model evaluates AWD in relation to available demographics and histology:
+## RNA-seq findings
 
-```r
-glm(
-  AWD ~ age_at_biopsy + sex + race_group + study_histology_group,
-  family = binomial()
-)
-```
+The primary AWD versus NED DESeq2 model identified:
 
-See [`docs/COVARIATE_MODELING.md`](docs/COVARIATE_MODELING.md).
+- 354 genes at FDR < 0.05
+- 110 genes higher in AWD with |log2FC| >= 1
+- 41 genes higher in NED with |log2FC| >= 1
 
-## 2. RNA-seq: QC, modeling, and global structure
+Leading AWD-associated genes include **IL1A, GJB2, GJB6, SLC2A1, LAMA3, KRT15, PKP1, DSC3, and IL1B**.
 
-Salmon-derived counts are validated, aligned to clinical metadata, and filtered before DESeq2.
+A race-adjusted sensitivity analysis in 107 samples retained **230 FDR-significant genes**, supporting persistence of a substantial disease-status transcriptional signal after adjustment for one major demographic covariate.
 
-The primary source model is:
+## Inflammasome findings
 
-```r
-design = ~ age_at_biopsy + sex + disease_group
-```
+At the individual-gene level, **CASP4** is higher in AWD:
 
-Samples missing required model covariates are excluded explicitly rather than silently retained.
+- median AWD = 8.58
+- median NED = 7.95
+- nominal P = 0.015
+- FDR = 0.20
 
-DESeq2 outputs include:
-- all genes;
-- BH-FDR significant genes;
-- strong-effect genes (`FDR < 0.05`, `|log2FC| >= 1`);
-- genes higher in AWD;
-- genes higher in NED;
-- normalized counts;
-- VST expression;
-- PCA coordinates.
+The composite inflammasome score is not significant in the simple unadjusted AWD/NED comparison, but in a complete-case multivariable model AWD is associated with a higher score after adjustment for race, age, sex, and histology:
 
-### Real aggregate DE result
+- beta = 0.367
+- P = 0.0317
 
-| Result | N |
-|---|---:|
-| Genes tested | **24,364** |
-| FDR < 0.05 | **354** |
-| Higher in AWD, FDR < 0.05 and \|log2FC\| ≥ 1 | **110** |
-| Higher in NED, FDR < 0.05 and \|log2FC\| ≥ 1 | **41** |
-| Race-adjusted FDR < 0.05 sensitivity result | **230** |
+Race-associated differences are also visible, including a lower adjusted composite score among Black/African American versus White patients:
 
-The race-adjusted result is kept conceptually separate from the primary age/sex-adjusted source model.
+- beta = -0.439
+- P = 0.0285
 
-## 3. Candidate expression biomarkers
+These results remain discovery-level and require robust sensitivity analysis and verified autoimmune-thyroiditis annotation.
 
-The project evaluated effect size together with descriptive discrimination rather than ranking genes on P value alone.
+## Somatic driver landscape
 
-| Gene | log2FC | AUC | 95% CI |
-|---|---:|---:|---:|
-| IL1A | 4.59 | 0.67 | 0.570–0.777 |
-| SLC2A1 | 2.30 | 0.64 | 0.528–0.749 |
-| GJB6 | 3.18 | 0.61 | 0.505–0.721 |
-| GJB2 | 3.37 | 0.60 | 0.495–0.714 |
-| ZPLD1 | 2.55 | 0.59 | 0.483–0.697 |
+The 139-sample mutation cohort is MAPK-dominant.
 
-**ROC analyses are discovery-level and are not presented as clinically validated classifiers.**
+### Primary driver prevalence
 
-## 4. Pathway enrichment and signaling biology
+- BRAF: 68/139 (48.9%)
+- HRAS: 10/139 (7.2%)
+- NRAS: 9/139 (6.5%)
+- PIK3CA: 5/139 (3.6%)
+- PTEN: 5/139 (3.6%)
+- KRAS: 4/139 (2.9%)
+- RET: 4/139 (2.9%)
+- TP53: 4/139 (2.9%)
 
-DESeq2 statistics are used for preranked FGSEA across:
+### Canonical MAPK groups
 
-- Hallmark
-- GO Biological Process
-- KEGG
-- Reactome
+- BRAF V600E: 64/139 (46.0%)
+- RAS hotspot: 19/139 (13.7%)
+- Other / no canonical MAPK hotspot: 56/139 (40.3%)
 
-The analysis tracks normalized enrichment score, FDR, and whether a pathway is enriched toward AWD or NED.
+Pathway-level mutation prevalence:
 
-### Prespecified tumor/thyroid programs
+- MAPK driver alteration: 69.1%
+- PI3K/AKT/mTOR: 8.6%
+- TP53/RB: 5.0%
+- WNT: 2.2%
+- DNA damage response: 1.4%
 
-The project also evaluates coordinated sample-level programs:
+## Race-associated driver architecture
 
-| Program | Genes detected | NED median | AWD median | FDR |
-|---|---:|---:|---:|---:|
-| Mitochondrial metabolism | 10 | -0.0009 | 0.148 | 0.590 |
-| Oxidative stress and ferroptosis | 10 | -0.0343 | 0.112 | 0.590 |
-| MAPK signaling | 12 | -0.212 | -0.0415 | 0.749 |
-| PI3K/AKT signaling | 10 | -0.350 | -0.322 | 0.749 |
-| Thyroid differentiation / iodine metabolism | 11 | 0.052 | -0.0481 | 0.846 |
-| EMT / invasion | 10 | 0.0387 | 0.0033 | 0.896 |
-| Inflammation / interferon response | 10 | 0.0052 | -0.130 | 0.915 |
+In the current exploratory Black versus White comparison:
 
-No prespecified program remained FDR-significant in the unadjusted AWD/NED program-level comparison. Mitochondrial and oxidative-stress distributions nevertheless motivated covariate-adjusted follow-up.
+- canonical MAPK group distribution differs by Fisher exact test, P = 0.000583;
+- RAS hotspot: 39.1% vs 4.9%;
+- BRAF V600E: 26.1% vs 50.8%;
+- NRAS: 30.4% vs 1.6%, gene-level FDR = 0.0035.
 
-See [`docs/PATHWAY_AND_SIGNALING.md`](docs/PATHWAY_AND_SIGNALING.md).
+An adjusted NRAS sensitivity model remains significant after histology, age, and sex adjustment:
 
-## 5. Inflammasome and immune architecture
+- OR approximately 18.9
+- P = 0.00071
 
-The prespecified inflammasome panel contains:
+These results are preliminary and require final harmonized cohort filtering and robustness checks before strong disparity claims.
 
-`NLRP3, NLRP1, NLRC4, AIM2, PYCARD, CASP1, CASP4, CASP5, IL18, GSDMD, NFKB1, RELA, TXNIP`.
+## Disease-status mutation results
 
-### Individual genes
+Mutation-only AWD/NED differences are comparatively weak.
 
-| Gene | NED median | AWD median | Difference | P | FDR |
-|---|---:|---:|---:|---:|---:|
-| CASP4 | 7.95 | 8.58 | +0.627 | 0.0154 | 0.200 |
-| GSDMD | 7.72 | 7.86 | +0.132 | 0.121 | 0.514 |
-| NLRP3 | 7.29 | 7.02 | -0.270 | 0.206 | 0.535 |
-| CASP1 | 7.04 | 7.17 | +0.126 | 0.382 | 0.828 |
+- BRAF: 48.6% AWD vs 50.0% NED
+- NRAS: 11.1% AWD vs 0% NED, nominal P = 0.049 but not FDR-significant
+- MAPK pathway: 70.8% AWD vs 65.8% NED
+- PI3K/AKT/mTOR: 8.3% AWD vs 7.9% NED
 
-CASP4 is the strongest individual-gene signal, but it does not remain FDR-significant.
+No tested mutation-only pathway is FDR-significant.
 
-### Composite program and covariates
+This is why CNV and fusion integration remains necessary before drawing pathway-level prognostic conclusions.
 
-The composite inflammasome score is constructed from gene-wise standardized VST expression.
+## TERT promoter alterations
 
-Aggregate project results include:
+Canonical TERT promoter mutations were detected in:
 
-- race association: Kruskal `P=0.0155`, FDR `0.031`;
-- Black vs White pairwise BH `P=0.019`;
-- adjusted Black vs White coefficient `β=-0.439`, `P=0.0285`;
-- adjusted AWD coefficient `β=0.367`, `P=0.0317`.
+- 27/139 tumors (19.4%)
+- C228T: 23/27 TERT-mutant tumors
+- C250T: 4/27 TERT-mutant tumors
+- median VAF = 0.351
+- median alternate reads = 33
 
-These results illustrate why **covariate-aware modeling changes the interpretation of pathway-level signals**.
+TERT is retained as an explicit molecular feature for future outcome and DNA-RNA analyses.
 
-### Thyroiditis
+## Current completion boundary
 
-Autoimmune-thyroiditis evidence is defined conservatively using pathology and/or clearly positive thyroid-autoantibody evidence. When immune-deconvolution outputs are available, cell-type estimates can be evaluated by thyroiditis, disease status, race, age group, and sex.
+### Completed / substantially advanced
 
-See [`docs/INFLAMMASOME_AND_IMMUNE.md`](docs/INFLAMMASOME_AND_IMMUNE.md).
-
-## 6. Somatic driver architecture
-
-The DNA workflow reconciles provisional and curated calls into an analysis-ready driver layer and collapses them to patient-level alteration matrices.
-
-### Real aggregate driver prevalence
-
-| Gene | Mutated | Prevalence |
-|---|---:|---:|
-| BRAF | 68 | 48.9% |
-| HRAS | 10 | 7.2% |
-| NRAS | 9 | 6.5% |
-| PIK3CA | 5 | 3.6% |
-| PTEN | 5 | 3.6% |
-| KRAS | 4 | 2.9% |
-| RET | 4 | 2.9% |
-| TP53 | 4 | 2.9% |
-
-Rare alterations are analyzed preferentially at the pathway level rather than overinterpreted individually.
-
-## 7. Canonical MAPK molecular groups
-
-The project defines three patient-level states:
-
-| Group | N | % |
-|---|---:|---:|
-| BRAF V600E | **64** | **46.0%** |
-| Other / no canonical MAPK hotspot | **56** | **40.3%** |
-| RAS hotspot | **19** | **13.7%** |
-
-This grouping is used for clinical interpretation and future DNA–RNA pathway integration.
-
-## 8. DNA signaling pathways
-
-The public configuration explicitly records pathway membership.
-
-### MAPK
-`BRAF, NRAS, HRAS, KRAS, NF1, RET`
-
-### PI3K / AKT / mTOR
-`PIK3CA, AKT1, PTEN, MTOR, TSC1, TSC2`
-
-### Cell cycle / tumor suppression
-`TP53, RB1, APC`
-
-### DNA repair
-`ATM, ATR, CHEK2, BRCA1, BRCA2`
-
-### Thyroid-associated
-`DICER1, MEN1`
-
-This makes the biological decision logic reviewable instead of burying it in code.
-
-## 9. Race-stratified molecular architecture
-
-In the current mutation-only analysis, canonical MAPK molecular-group distribution differed between Black and White patients:
-
-**Fisher exact P = 0.000583.**
-
-The observed pattern suggested relatively greater RAS-hotspot and lower BRAF V600E representation among Black/African American patients in this cohort.
-
-This is a **discovery-level association**, not a causal ancestry claim. The project explicitly calls for adjustment/sensitivity analysis incorporating histology, age, sex, sequencing depth, and sample size.
-
-## 10. AWD/NED driver comparisons
-
-Current mutation-only observations indicate that:
-- BRAF prevalence is similar in AWD and NED;
-- NRAS is concentrated more heavily in AWD in the plotted subset;
-- RET appears more frequent in NED in the plotted subset;
-- sparse drivers require exact/pathway-level modeling.
-
-The prognosis question cannot be fully resolved from mutation-only data because CNV and fusion events are not yet fully integrated.
-
-## 11. DNA–RNA integration
-
-The matched multi-omics layer is designed to compare DNA states such as BRAF/RAS/PI3K with RNA phenotypes including:
-
-- MAPK signaling
-- mTORC1 / PI3K activity
-- E2F / G2M / MYC
-- glycolysis
-- oxidative phosphorylation
-- EMT
-- interferon / inflammation
-- oxidative stress
-- thyroid differentiation
-
-See [`docs/MULTIOMICS_INTEGRATION.md`](docs/MULTIOMICS_INTEGRATION.md).
-
-## 12. What is completed versus staged
-
-A major principle of this public repository is not to present planned work as completed.
-
-### Supported by current project materials
-- cohort / metadata harmonization
-- histology refinement and medullary exclusion
-- clinical Table 1 / missingness summaries
-- adjusted AWD demographic model
-- DESeq2 + VST/PCA
-- race-adjusted RNA sensitivity result
-- FGSEA
-- thyroid/stress program scoring
-- inflammasome gene / composite analyses
-- MAF/driver reconciliation
-- primary driver prevalence
+- RNA AWD/NED differential expression
+- race-adjusted RNA sensitivity
+- thyroid-program scoring
+- inflammasome AWD/NED and demographic modeling
+- somatic mutation QC and driver reconciliation
+- patient-level driver matrix
 - canonical MAPK molecular groups
-- discovery-level race-stratified MAPK comparison
+- race-associated mutation analyses
+- mutation-only AWD/NED comparisons
+- TERT hotspot characterization
 
-### Conditional / partially implemented
-- thyroiditis annotation
-- immune deconvolution
-- expanded robust demographic sensitivity modeling
+### Not yet complete
 
-### Staged
-- full CNV integration
-- full fusion/rearrangement integration
-- final mutational-signature layer
-- fully integrated mutation+CNV+fusion outcome models
-- TCGA-THCA validation
+- finalized CNV analysis
+- actionable fusion analysis
+- COSMIC mutational-signature analysis
+- verified autoimmune-thyroiditis immune deconvolution
+- completed matched DNA-RNA integration
+- harmonized CARIS-TCGA validation
 
-See [`docs/COMPLETION_STATUS.md`](docs/COMPLETION_STATUS.md).
+These unfinished layers are documented as a roadmap and are not presented as completed results.
 
 ## Repository structure
 
 ```text
-config/
-  analysis_parameters.yml
-  gene_sets.json
-data/synthetic/
-docs/
-scripts/R/
-results/
-  aggregate_real_results/
-  example_tables/
-scripts/python/
-.github/workflows/
+.
+├── README.md
+├── config/
+├── data/
+│   ├── README.md
+│   └── synthetic/
+├── docs/
+├── scripts/
+│   ├── R/
+│   └── python/
+└── results/
+    ├── README.md
+    ├── figures/
+    └── tables/
 ```
 
-## Reproducibility
+## Active R workflow
 
-The synthetic public layer is designed to exercise the workflow without redistributing restricted data.
+1. `00_setup.R`
+2. `01_build_analysis_metadata.R`
+3. `02_prepare_rna_counts.R`
+4. `03_deseq2_awd_ned.R`
+5. `04_race_adjusted_rna_sensitivity.R`
+6. `05_thyroid_programs_inflammasome.R`
+7. `06_driver_reconciliation.R`
+8. `07_mapk_tert_groups.R`
+9. `08_dna_clinical_associations.R`
+10. `09_matched_dna_rna_integration_scaffold.R`
+11. `10_future_layers_cnv_fusions_tcga.R`
+12. `11_make_portfolio_outputs.R`
 
-```bash
-python scripts/python/validate_inputs.py
-python scripts/python/privacy_check.py
+## Selected portfolio figures
 
-Rscript scripts/R/01_build_clinical_cohort.R
-Rscript scripts/R/02_table1_and_missingness.R
-Rscript scripts/R/03_adjusted_awd_clinical_model.R
-Rscript scripts/R/04_prepare_counts.R
-Rscript scripts/R/05_deseq2_primary_awd_ned.R
-Rscript scripts/R/06_vst_pca.R
-Rscript scripts/R/09_thyroid_program_scores.R
-Rscript scripts/R/13_driver_reconciliation.R
-Rscript scripts/R/14_mapk_molecular_groups.R
-Rscript scripts/R/15_driver_prevalence.R
-```
+### RNA differential-expression summary
 
-## Skills demonstrated
+![RNA AWD vs NED summary](results/figures/rna_awd_ned_summary.png)
 
-**Clinical bioinformatics:** endpoint harmonization, histology curation, missing-data review, covariate construction, logistic regression.
+### Primary driver prevalence
 
-**RNA-seq:** Salmon counts, DESeq2, LFC shrinkage, VST/PCA, adjusted differential expression, effect-size prioritization.
+![Primary somatic driver prevalence](results/figures/driver_prevalence.png)
 
-**Pathway biology:** Hallmark, GO, KEGG, Reactome, FGSEA, sample-level pathway scoring, MAPK, PI3K/AKT, DNA repair, oxidative stress, hypoxia, EMT, interferon, thyroid differentiation.
+### Canonical MAPK molecular groups
 
-**Tumor immunology:** thyroiditis phenotype engineering, immune deconvolution scaffolding, inflammasome gene and composite-score analysis.
+![Canonical MAPK groups](results/figures/mapk_groups.png)
 
-**Cancer genomics:** MAF processing, curated driver reconciliation, hotspot grouping, mutation prevalence, pathway-level alteration matrices, exact testing.
+### Race-associated MAPK architecture
 
-**Multi-omics:** DNA–RNA matched analysis design, molecular-group to transcriptional-program integration, external-cohort harmonization strategy.
+![Race-associated MAPK group distribution](results/figures/mapk_race_comparison.png)
 
-**Statistical rigor:** covariate adjustment, sparse-data exact tests, BH-FDR, sensitivity analyses, discovery-versus-validation distinction.
+### Inflammasome summary
 
-## Data governance
+![Inflammasome results](results/figures/inflammasome_summary.png)
 
-No real patient-level identifiers, sequencing matrices, institutional paths, protected clinical records, or restricted CARIS data are distributed. Real results are limited to aggregate non-patient-level summaries; synthetic data are used for public reproducibility.
+### TERT promoter landscape
+
+![TERT promoter mutation landscape](results/figures/tert_promoter_summary.png)
+
+## Privacy
+
+Restricted patient-level clinical, sequencing, and molecular data are not distributed here. Public code is designed around synthetic, aggregate, public, or otherwise approved inputs.
+
+## License and reuse
+
+This repository is shared for research transparency and portfolio demonstration. No open-source license is currently granted for reuse, redistribution, or derivative works. Please contact the author regarding reuse of code or materials.

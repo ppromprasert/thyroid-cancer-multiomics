@@ -1,7 +1,0 @@
-race_group,mapk_group,n,prop
-Black,BRAF V600E,4,0.16666666666666666
-Black,Other / no canonical MAPK hotspot,16,0.6666666666666666
-Black,RAS hotspot,4,0.16666666666666666
-White,BRAF V600E,36,0.37894736842105264
-White,Other / no canonical MAPK hotspot,51,0.5368421052631579
-White,RAS hotspot,8,0.08421052631578947

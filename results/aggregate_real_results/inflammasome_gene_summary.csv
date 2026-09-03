@@ -1,5 +1,0 @@
-gene,NED_median,AWD_median,median_difference,p_value,FDR
-CASP4,7.95,8.58,0.627,0.0154,0.2
-GSDMD,7.72,7.86,0.132,0.121,0.514
-NLRP3,7.29,7.02,-0.27,0.206,0.535
-CASP1,7.04,7.17,0.126,0.382,0.828

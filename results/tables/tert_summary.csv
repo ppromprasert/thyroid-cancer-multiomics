@@ -1,0 +1,8 @@
+metric,value
+TERT-mutant tumors,27
+Total tumors,139
+TERT prevalence percent,19.4
+C228T among TERT-mutant,23
+C250T among TERT-mutant,4
+Median VAF,0.351
+Median alternate reads,33

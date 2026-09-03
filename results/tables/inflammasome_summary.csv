@@ -1,0 +1,5 @@
+analysis,estimate_or_median,p_value,FDR_or_note
+CASP4 AWD median,8.58,0.015,FDR 0.20
+CASP4 NED median,7.95,,
+Adjusted AWD inflammasome score beta,0.367,0.0317,"Adjusted for race, age, sex, histology"
+Adjusted Black vs White inflammasome beta,-0.439,0.0285,Complete-case model

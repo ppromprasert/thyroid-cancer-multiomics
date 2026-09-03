@@ -1,0 +1,12 @@
+layer,metric,value
+RNA,Final non-medullary AWD/NED,130
+RNA,NED,91
+RNA,AWD,39
+RNA,Genes tested,24364
+RNA,Samples with reported race,107
+DNA,MAF samples,139
+DNA,With clinical metadata,121
+DNA,AWD/NED subset,101
+DNA,AWD,68
+DNA,NED,33
+DNA,Low-depth flagged,20

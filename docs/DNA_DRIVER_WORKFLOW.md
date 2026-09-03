@@ -1,26 +1,27 @@
-# DNA Driver Workflow
+# Somatic DNA Driver Workflow
 
-## Driver reconciliation
-The DNA workflow separates provisional candidate tumor calls from curated driver variants and produces an analysis-ready driver layer. Variants are collapsed to patient-level gene/pathway presence matrices for clinical testing.
+The DNA workflow uses somatic MAF/Funcotator outputs and curated driver information.
 
-## Major drivers
-Real aggregate prevalence is provided in `results/aggregate_real_results/driver_prevalence.csv`.
+## Reconciliation logic
 
-## Canonical MAPK molecular groups
-Patients are grouped as:
-1. BRAF V600E
-2. RAS hotspot
-3. Other / no canonical MAPK hotspot
+1. import per-sample mutation outputs;
+2. standardize variant keys;
+3. reconcile provisional and curated driver calls;
+4. retain a conservative analysis-ready driver set;
+5. collapse to patient-level alteration matrices;
+6. define canonical thyroid cancer molecular groups.
 
-This representation is more clinically interpretable than testing every rare driver independently.
+Current driver objects include:
 
-## DNA signaling pathways
-The public gene-set configuration includes:
-- MAPK
-- PI3K/AKT/mTOR
-- cell-cycle/tumor suppression
-- DNA repair
-- thyroid-associated genes
+| Driver object | Rows |
+|---|---:|
+| Provisional drivers | 188 |
+| Curated driver variants | 236 |
+| Analysis-ready drivers | 47 |
+| Tier 1 hotspots | 23 |
 
-## Mutation burden
-The project reports curated driver variants per patient. It intentionally does **not** call this formal mutations-per-megabase unless callable panel territory is known.
+## Primary driver prevalence
+
+BRAF is the dominant primary driver, followed by HRAS and NRAS.
+
+Sparse lower-frequency events are better evaluated at pathway level than with unstable single-gene subgroup tests.

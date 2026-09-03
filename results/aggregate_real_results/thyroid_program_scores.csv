@@ -1,8 +1,0 @@
-program,genes_detected,NED_median,AWD_median,p_value,FDR
-Mitochondrial metabolism,10,-0.0009,0.148,0.133,0.59
-Oxidative stress and ferroptosis,10,-0.0343,0.112,0.169,0.59
-MAPK signaling,12,-0.212,-0.0415,0.428,0.749
-PI3K AKT signaling,10,-0.35,-0.322,0.402,0.749
-Thyroid differentiation and iodine metabolism,11,0.052,-0.0481,0.604,0.846
-EMT and invasion,10,0.0387,0.0033,0.768,0.896
-Inflammation and interferon response,10,0.0052,-0.13,0.915,0.915

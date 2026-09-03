@@ -1,12 +1,13 @@
-# Example Results — Synthetic Reproducibility Layer
+# Results
 
-All outputs in this directory are generated from synthetic data and demonstrate analytical implementation only.
+This directory contains privacy-safe aggregate summaries and figures representing completed analyses.
 
-- Synthetic samples: 150
-- Synthetic genes: 1000
-- Simplified expression results at BH-FDR < 0.05: 13
-- Analysis-ready synthetic driver records: 94
-- Synthetic BRAF V600E group: 52
-- Synthetic RAS-hotspot group: 13
+Recommended portfolio outputs include:
+- RNA AWD/NED differential-expression summary;
+- driver prevalence;
+- canonical MAPK groups;
+- race-associated MAPK composition;
+- inflammasome results;
+- TERT promoter landscape.
 
-These values are not patient-cohort results.
+No patient-level protected molecular or clinical data should be committed.

@@ -1,0 +1,5 @@
+feature,AWD_percent,NED_percent,note
+BRAF,48.6,50.0,Similar prevalence
+NRAS,11.1,0.0,Nominal P=0.049; not FDR significant
+MAPK pathway,70.8,65.8,No FDR-significant mutation-only pathway
+PI3K/AKT/mTOR,8.3,7.9,No FDR-significant mutation-only pathway
